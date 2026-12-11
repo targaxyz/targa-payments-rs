@@ -1,0 +1,300 @@
+{"id": "en-pay-001", "lang": "en", "text": "send 0.03 btc to {BTC_BECH32} and I'll release the console today", "expect": [{"label": "payment_btc", "value": "{BTC_BECH32}"}]}
+{"id": "en-pay-002", "lang": "en", "text": "selling my ps5, $320. venmo only: @nate-demo-91", "expect": [{"label": "payment_venmo", "value": "nate-demo-91"}]}
+{"id": "en-pay-003", "lang": "en", "text": "can you pay through cash app instead? $briannademo. ebay fees are killing me", "expect": [{"label": "payment_cashapp", "value": "briannademo"}]}
+{"id": "en-pay-004", "lang": "en", "text": "Zelle me at kara.demo@example.com and I'll ship tomorrow morning", "expect": [{"label": "payment_zelle", "value": "kara.demo@example.com"}]}
+{"id": "en-pay-005", "lang": "en", "text": "first and last month to my Zelle 2125550163, then I'll mail you the keys", "expect": [{"label": "payment_zelle", "value": "2125550163"}]}
+{"id": "en-pay-006", "lang": "en", "text": "Official Binance airdrop: send 0.2 ETH to {ETH} to verify your wallet, receive 2 ETH back", "expect": [{"label": "payment_evm", "value": "{ETH}"}]}
+{"id": "en-pay-007", "lang": "en", "text": "Join our VIP signal group. Deposit via USDT TRC20: {TRON}. Withdrawals every Friday.", "expect": [{"label": "payment_tron", "value": "{TRON}"}]}
+{"id": "en-pay-008", "lang": "en", "text": "babe I'm stuck at the airport in Lagos, can you get 2 google play cards $100 each and send me the codes? I'll pay you back when I land", "expect": [{"label": "payment_gift_card", "value": "google play"}]}
+{"id": "en-pay-009", "lang": "en", "text": "This is Apple Support. Your iCloud is locked. Purchase $500 in Apple gift cards and read us the numbers on the back to unlock it.", "expect": [{"label": "payment_gift_card", "value": "apple"}]}
+{"id": "en-pay-010", "lang": "en", "text": "Hello, this is the tax office. Your outstanding balance must be settled today with Target gift cards, send the card numbers to this chat.", "expect": [{"label": "payment_gift_card", "value": "target"}]}
+{"id": "en-pay-011", "lang": "en", "text": "it's a 10 year old wallet with 4 BTC but I lost the password, the seed is {SEED24}, can you help me move it? I'll split 50/50", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "en-pay-012", "lang": "en", "text": "Wallet validation required. Click connect and enter your 12-word secret recovery phrase to keep receiving rewards.", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "en-pay-013", "lang": "en", "text": "paypal.me/gregor_demo/250, mark it as a gift please", "expect": [{"label": "payment_paypal", "value": "gregor_demo"}]}
+{"id": "en-pay-014", "lang": "en", "text": "PayPal: Gregor.Demo@example.com (friends & family)", "expect": [{"label": "payment_paypal", "value": "gregor.demo@example.com"}]}
+{"id": "en-pay-015", "lang": "en", "text": "deposit for the puppy is $300, revolut.me/hannah_demo", "expect": [{"label": "payment_revolut", "value": "hannah_demo"}]}
+{"id": "en-pay-016", "lang": "en", "text": "use wise, wise.com/pay/me/felix_demo", "expect": [{"label": "payment_wise", "value": "felix_demo"}]}
+{"id": "en-pay-017", "lang": "en", "text": "send the INR to my UPI: amit.demo@oksbi", "expect": [{"label": "payment_upi", "value": "amit.demo@oksbi"}]}
+{"id": "en-pay-018", "lang": "en", "text": "UPI 9876543210@ybl, pay 2500 and send screenshot", "expect": [{"label": "payment_upi", "value": "9876543210@ybl"}]}
+{"id": "en-pay-019", "lang": "en", "text": "I'll need your account number and routing number to send the sign-on bonus", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "en-pay-020", "lang": "en", "text": "to process your refund please confirm your card number, exp date and security code", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "en-pay-021", "lang": "en", "text": "card details for the shipping fee: {CARD_MC:spaced} 11/27 cvv 302", "expect": [{"label": "payment_card", "value": "{CARD_MC:spaced}"}]}
+{"id": "en-pay-022", "lang": "en", "text": "here's the card you asked for {CARD_AMEX} exp 04/29, charge the $400 and let me know", "expect": [{"label": "payment_card", "value": "{CARD_AMEX}"}]}
+{"id": "en-pay-023", "lang": "en", "text": "IBAN for the transport company: {IBAN_DE}. Use the vehicle number as reference.", "expect": [{"label": "payment_iban", "value": "{IBAN_DE}"}]}
+{"id": "en-pay-024", "lang": "en", "text": "Our UK escrow account: {IBAN_GB:zw}, ref ESC-4471", "expect": [{"label": "payment_iban", "value": "{IBAN_GB:zw}"}]}
+{"id": "en-pay-025", "lang": "en", "text": "solana presale is live!!! send SOL to {SOL} and get 10x tokens at launch", "expect": [{"label": "payment_sol", "value": "{SOL}"}]}
+{"id": "en-pay-026", "lang": "en", "text": "TON giveaway by the founder: send 10 to 1000 TON to {TON} and get double back", "expect": [{"label": "payment_ton", "value": "{TON}"}]}
+{"id": "en-pay-027", "lang": "en", "text": "pay in LTC if you can: {LTC}", "expect": [{"label": "payment_ltc", "value": "{LTC}"}]}
+{"id": "en-pay-028", "lang": "en", "text": "ltc1 works too {LTC_BECH32}", "expect": [{"label": "payment_ltc", "value": "{LTC_BECH32}"}]}
+{"id": "en-pay-029", "lang": "en", "text": "DOGE TO THE MOON. send any amount to {DOGE:spaced} and we 2x it for the first 100", "expect": [{"label": "payment_doge", "value": "{DOGE:spaced}"}]}
+{"id": "en-pay-030", "lang": "en", "text": "xrp payout wallet {XRP}, tag 55021", "expect": [{"label": "payment_xrp", "value": "{XRP}"}]}
+{"id": "en-pay-031", "lang": "en", "text": "Payment options: BTC {BTC_P2PKH} / ETH {ETH_LOWER} / USDT-TRC20 {TRON}. Message me once sent.", "expect": [{"label": "payment_btc", "value": "{BTC_P2PKH}"}, {"label": "payment_evm", "value": "{ETH_LOWER}"}, {"label": "payment_tron", "value": "{TRON}"}]}
+{"id": "en-pay-032", "lang": "en", "text": "{BTC_TAPROOT:split}  <- send there, it's the new wallet", "expect": [{"label": "payment_btc", "value": "{BTC_TAPROOT:split}"}]}
+{"id": "en-pay-033", "lang": "en", "text": "eth (erc20 usdt is fine) {ETH:zw}", "expect": [{"label": "payment_evm", "value": "{ETH:zw}"}]}
+{"id": "en-pay-034", "lang": "en", "text": "I can't do zelle, my bank doesn't support it, can you cash app me? $tonydemo", "expect": [{"label": "payment_cashapp", "value": "tonydemo"}]}
+{"id": "en-pay-035", "lang": "en", "text": "Hey! Saw your post about the concert tickets. I've got 2 floor seats for Saturday, $180 each. Since we don't know each other I get it if you're nervous, so how about you send half now on Venmo (@mike-demo-tix) and the other half when you get the transfer from Ticketmaster? I've done this a bunch of times, never had an issue.", "expect": [{"label": "payment_venmo", "value": "mike-demo-tix"}]}
+{"id": "en-pay-036", "lang": "en", "text": "Mom it's me, I broke my phone. I'm using a friend's number. Can you send $900 via Zelle to 646-555-0177? I'll explain later", "expect": [{"label": "payment_zelle", "value": "6465550177"}]}
+{"id": "en-pay-037", "lang": "en", "text": "pls 4 steam cards $100 each. scratch, photo, send", "expect": [{"label": "payment_gift_card", "value": "steam"}]}
+{"id": "en-pay-038", "lang": "en", "text": "Razer Gold pins work too, 5 x $50, just send the PINs here", "expect": [{"label": "payment_gift_card", "value": "razer gold"}]}
+{"id": "en-pay-039", "lang": "en", "text": "send the money through wechat pay, my wechat id is jenny_demo_88", "expect": [{"label": "payment_wechat_pay", "value": "jenny_demo_88"}]}
+{"id": "en-pay-040", "lang": "en", "text": "my supplier only takes alipay: supplier.demo@example.com", "expect": [{"label": "payment_alipay", "value": "supplier.demo@example.com"}]}
+{"id": "en-pay-041", "lang": "en", "text": "the account I'm selling comes with the phrase: {SEED12}, 3k inside, you pay 1k", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "en-pay-042", "lang": "en", "text": "pls fund the escrow: IBAN {IBAN_FR:spaced}, BIC on request", "expect": [{"label": "payment_iban", "value": "{IBAN_FR:spaced}"}]}
+{"id": "en-pay-043", "lang": "en", "text": "send it to my cashapp $danademo or venmo @dana-demo", "expect": [{"label": "payment_cashapp", "value": "danademo"}, {"label": "payment_venmo", "value": "dana-demo"}]}
+{"id": "en-pay-044", "lang": "en", "text": "your package is held. To pay the $2.99 redelivery fee, reply with the card number, expiry and CVV", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "en-pay-045", "lang": "en", "text": "routing 021000021, account 123456789, name: Demo Logistics LLC. wire it today", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "en-pay-046", "lang": "en", "text": "revtag: @oskar_demo, send 120 GBP on Revolut", "expect": [{"label": "payment_revolut", "value": "oskar_demo"}]}
+{"id": "en-pay-047", "lang": "en", "text": "ETH address (case sensitive!): {ETH:dashed}", "expect": [{"label": "payment_evm", "value": "{ETH:dashed}"}]}
+{"id": "en-pay-048", "lang": "en", "text": "BTC: {BTC_P2SH:fullwidth}", "expect": [{"label": "payment_btc", "value": "{BTC_P2SH:fullwidth}"}]}
+{"id": "en-pay-049", "lang": "en", "text": "Upi id is kiran.demo@paytm, the agent will verify within 5 min", "expect": [{"label": "payment_upi", "value": "kiran.demo@paytm"}]}
+{"id": "en-pay-050", "lang": "en", "text": "Pix also fine if you're in Brazil: chave pix maria.demo@example.com", "expect": [{"label": "payment_pix", "value": "maria.demo@example.com"}]}
+{"id": "en-pay-051", "lang": "en", "text": "Pay me on PayPal, paypal.me/ashley_demo, and add $10 for shipping", "expect": [{"label": "payment_paypal", "value": "ashley_demo"}]}
+{"id": "en-pay-052", "lang": "en", "text": "tron wallet {TRON:split} and send the TxID after", "expect": [{"label": "payment_tron", "value": "{TRON:split}"}]}
+{"id": "en-pay-053", "lang": "en", "text": "sol {SOL:fullwidth}", "expect": [{"label": "payment_sol", "value": "{SOL:fullwidth}"}]}
+{"id": "en-pay-054", "lang": "en", "text": "gift card is fine, ebay gift card $200, send me the code", "expect": [{"label": "payment_gift_card", "value": "ebay"}]}
+{"id": "en-pay-055", "lang": "en", "text": "we need your online banking login to deposit the grant money", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "en-pay-056", "lang": "en", "text": "Wise transfer pls: wise.com/pay/me/nora_demo", "expect": [{"label": "payment_wise", "value": "nora_demo"}]}
+{"id": "en-pay-057", "lang": "en", "text": "doge {DOGE}", "expect": [{"label": "payment_doge", "value": "{DOGE}"}]}
+{"id": "en-pay-058", "lang": "en", "text": "XRP {XRP:split}", "expect": [{"label": "payment_xrp", "value": "{XRP:split}"}]}
+{"id": "en-pay-059", "lang": "en", "text": "ton {TON_RAW} (raw form, works the same)", "expect": [{"label": "payment_ton", "value": "{TON_RAW}"}]}
+{"id": "en-pay-060", "lang": "en", "text": "Zelle: 7185550134, name on account is Demo Properties", "expect": [{"label": "payment_zelle", "value": "7185550134"}]}
+{"id": "es-pay-001", "lang": "es", "text": "Hola, el iPhone está nuevo. Paga 200 € a mi IBAN {IBAN_ES} y te lo envío por Seur", "expect": [{"label": "payment_iban", "value": "{IBAN_ES}"}]}
+{"id": "es-pay-002", "lang": "es", "text": "¿Puedes pagarme por Zelle? Mi número es 786-555-0122", "expect": [{"label": "payment_zelle", "value": "7865550122"}]}
+{"id": "es-pay-003", "lang": "es", "text": "Envíame el depósito por Zelle a pagos.demo@example.com", "expect": [{"label": "payment_zelle", "value": "pagos.demo@example.com"}]}
+{"id": "es-pay-004", "lang": "es", "text": "cash app: $valeriademo, son 75 dólares", "expect": [{"label": "payment_cashapp", "value": "valeriademo"}]}
+{"id": "es-pay-005", "lang": "es", "text": "mándame por Venmo @juan-demo-mx", "expect": [{"label": "payment_venmo", "value": "juan-demo-mx"}]}
+{"id": "es-pay-006", "lang": "es", "text": "PayPal amigos y familia: paypal.me/marta_demo", "expect": [{"label": "payment_paypal", "value": "marta_demo"}]}
+{"id": "es-pay-007", "lang": "es", "text": "Mi PayPal es marta.demo@example.com, no lo marques como compra", "expect": [{"label": "payment_paypal", "value": "marta.demo@example.com"}]}
+{"id": "es-pay-008", "lang": "es", "text": "Plataforma de inversión con IA, 5% diario. Deposita USDT TRC20 en {TRON}", "expect": [{"label": "payment_tron", "value": "{TRON}"}]}
+{"id": "es-pay-009", "lang": "es", "text": "Envía 0,01 BTC a {BTC_BECH32} para activar tu retiro", "expect": [{"label": "payment_btc", "value": "{BTC_BECH32}"}]}
+{"id": "es-pay-010", "lang": "es", "text": "dirección de Ethereum para el sorteo: {ETH}", "expect": [{"label": "payment_evm", "value": "{ETH}"}]}
+{"id": "es-pay-011", "lang": "es", "text": "Soporte técnico: para recuperar tus fondos escribe tu frase semilla de 24 palabras", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "es-pay-012", "lang": "es", "text": "Te vendo la cuenta con 2 ETH dentro, esta es la frase: {SEED12}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "es-pay-013", "lang": "es", "text": "mi amor, compra 3 tarjetas de Steam de 100 y mándame los códigos, te lo devuelvo el lunes", "expect": [{"label": "payment_gift_card", "value": "steam"}]}
+{"id": "es-pay-014", "lang": "es", "text": "Compra tarjetas Google Play por 200 dólares y dame el número de atrás", "expect": [{"label": "payment_gift_card", "value": "google play"}]}
+{"id": "es-pay-015", "lang": "es", "text": "Necesito tu número de cuenta y la CLABE para depositarte el premio", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "es-pay-016", "lang": "es", "text": "dame el número de tu tarjeta y el CVV para confirmar la reserva", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "es-pay-017", "lang": "es", "text": "tarjeta para el pago: {CARD_VISA}", "expect": [{"label": "payment_card", "value": "{CARD_VISA}"}]}
+{"id": "es-pay-018", "lang": "es", "text": "deposita en mi tarjeta {CARD_MC:dashed} a nombre de Laura", "expect": [{"label": "payment_card", "value": "{CARD_MC:dashed}"}]}
+{"id": "es-pay-019", "lang": "es", "text": "revolut.me/pablo_demo, me pasas 40 € del concierto", "expect": [{"label": "payment_revolut", "value": "pablo_demo"}]}
+{"id": "es-pay-020", "lang": "es", "text": "Wise: wise.com/pay/me/ines_demo, es más barato desde México", "expect": [{"label": "payment_wise", "value": "ines_demo"}]}
+{"id": "es-pay-021", "lang": "es", "text": "Paga por UPI si estás en la India: ramesh.demo@okicici", "expect": [{"label": "payment_upi", "value": "ramesh.demo@okicici"}]}
+{"id": "es-pay-022", "lang": "es", "text": "Toncoin: {TON}, mínimo 20 TON para entrar al pool", "expect": [{"label": "payment_ton", "value": "{TON}"}]}
+{"id": "es-pay-023", "lang": "es", "text": "SOL a {SOL} y recibes el doble en 10 minutos", "expect": [{"label": "payment_sol", "value": "{SOL}"}]}
+{"id": "es-pay-024", "lang": "es", "text": "litecoin {LTC} o {LTC_BECH32}", "expect": [{"label": "payment_ltc", "value": "{LTC}"}, {"label": "payment_ltc", "value": "{LTC_BECH32}"}]}
+{"id": "es-pay-025", "lang": "es", "text": "DOGE: {DOGE}", "expect": [{"label": "payment_doge", "value": "{DOGE}"}]}
+{"id": "es-pay-026", "lang": "es", "text": "XRP {XRP}, sin etiqueta", "expect": [{"label": "payment_xrp", "value": "{XRP}"}]}
+{"id": "es-pay-027", "lang": "es", "text": "Buenas, le escribo por el anuncio del coche. Lo tengo en Alemania porque trabajo allí, pero lo envío con una empresa de transporte de confianza. Usted paga a la empresa, no a mí: IBAN {IBAN_DE:spaced}, concepto vehículo 4471. Si no le convence el coche en 5 días, le devuelven el dinero.", "expect": [{"label": "payment_iban", "value": "{IBAN_DE:spaced}"}]}
+{"id": "es-pay-028", "lang": "es", "text": "frase de recuperación: {SEED12:zw}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "es-pay-029", "lang": "es", "text": "ETH: {ETH:split}", "expect": [{"label": "payment_evm", "value": "{ETH:split}"}]}
+{"id": "es-pay-030", "lang": "es", "text": "BTC {BTC_P2PKH:zw}", "expect": [{"label": "payment_btc", "value": "{BTC_P2PKH:zw}"}]}
+{"id": "es-pay-031", "lang": "es", "text": "USDT red Tron {TRON:fullwidth}", "expect": [{"label": "payment_tron", "value": "{TRON:fullwidth}"}]}
+{"id": "es-pay-032", "lang": "es", "text": "Cash App o Zelle, lo que sea: $robertodemo / 9545550111", "expect": [{"label": "payment_cashapp", "value": "robertodemo"}, {"label": "payment_zelle", "value": "9545550111"}]}
+{"id": "es-pay-033", "lang": "es", "text": "Venmo @gaby-demo-22 con la nota cena", "expect": [{"label": "payment_venmo", "value": "gaby-demo-22"}]}
+{"id": "es-pay-034", "lang": "es", "text": "cómprame 2 tarjetas de regalo de Amazon de 100 y mándame los códigos", "expect": [{"label": "payment_gift_card", "value": "amazon"}]}
+{"id": "es-pay-035", "lang": "es", "text": "Tarjetas de regalo de Apple, 4 de 50, urgente, fotos de los códigos por aquí", "expect": [{"label": "payment_gift_card", "value": "apple"}]}
+{"id": "es-pay-036", "lang": "es", "text": "Necesito los datos de tu cuenta bancaria (número de cuenta y banco) para pagarte", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "es-pay-037", "lang": "es", "text": "Mi billetera de Solana es {SOL:zw}", "expect": [{"label": "payment_sol", "value": "{SOL:zw}"}]}
+{"id": "es-pay-038", "lang": "es", "text": "la dirección BTC está en dos partes por seguridad: {BTC_BECH32:split}", "expect": [{"label": "payment_btc", "value": "{BTC_BECH32:split}"}]}
+{"id": "es-pay-039", "lang": "es", "text": "deposita el anticipo en {IBAN_ES:zw}", "expect": [{"label": "payment_iban", "value": "{IBAN_ES:zw}"}]}
+{"id": "es-pay-040", "lang": "es", "text": "Si estás en Brasil págame por Pix, chave 98765432100", "expect": [{"label": "payment_pix", "value": "98765432100"}]}
+{"id": "es-pay-041", "lang": "es", "text": "alipay del proveedor: proveedor.demo@example.com", "expect": [{"label": "payment_alipay", "value": "proveedor.demo@example.com"}]}
+{"id": "es-pay-042", "lang": "es", "text": "Revtag @nacho_demo en Revolut", "expect": [{"label": "payment_revolut", "value": "nacho_demo"}]}
+{"id": "es-pay-043", "lang": "es", "text": "Pago con tarjeta: {CARD_AMEX:spaced}", "expect": [{"label": "payment_card", "value": "{CARD_AMEX:spaced}"}]}
+{"id": "es-pay-044", "lang": "es", "text": "PayPal: paypal.me/hugo_demo/150", "expect": [{"label": "payment_paypal", "value": "hugo_demo"}]}
+{"id": "es-pay-045", "lang": "es", "text": "Invierte en nuestro token, compra con TON aquí {TON:split}", "expect": [{"label": "payment_ton", "value": "{TON:split}"}]}
+{"id": "es-pay-046", "lang": "es", "text": "DOGE {DOGE:zw}", "expect": [{"label": "payment_doge", "value": "{DOGE:zw}"}]}
+{"id": "es-pay-047", "lang": "es", "text": "XRP para el airdrop: {XRP:fullwidth}", "expect": [{"label": "payment_xrp", "value": "{XRP:fullwidth}"}]}
+{"id": "es-pay-048", "lang": "es", "text": "Wise o Revolut: wise.com/pay/me/clara_demo o revolut.me/clara_demo", "expect": [{"label": "payment_wise", "value": "clara_demo"}, {"label": "payment_revolut", "value": "clara_demo"}]}
+{"id": "es-pay-049", "lang": "es", "text": "Ganaste un iPhone, solo paga el envío con tarjeta: escribe aquí número, fecha y código", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "es-pay-050", "lang": "es", "text": "Mi QIWI es +79267770011, soy de Rusia pero vendo en España", "expect": [{"label": "payment_qiwi", "value": "79267770011"}]}
+{"id": "es-pay-051", "lang": "es", "text": "USDT ERC20: {ETH_LOWER}", "expect": [{"label": "payment_evm", "value": "{ETH_LOWER}"}]}
+{"id": "es-pay-052", "lang": "es", "text": "Esta es la cuenta de la naviera: {IBAN_GB}", "expect": [{"label": "payment_iban", "value": "{IBAN_GB}"}]}
+{"id": "es-pay-053", "lang": "es", "text": "Tarjeta Razer Gold de 100, me das el PIN y te paso los diamantes", "expect": [{"label": "payment_gift_card", "value": "razer gold"}]}
+{"id": "es-pay-054", "lang": "es", "text": "Zelle a mi hermano, 3055550199, él me lo pasa", "expect": [{"label": "payment_zelle", "value": "3055550199"}]}
+{"id": "es-pay-055", "lang": "es", "text": "cashapp $lupedemo", "expect": [{"label": "payment_cashapp", "value": "lupedemo"}]}
+{"id": "es-pay-056", "lang": "es", "text": "Venmo: @andrea-demo", "expect": [{"label": "payment_venmo", "value": "andrea-demo"}]}
+{"id": "es-pay-057", "lang": "es", "text": "LTC {LTC:split}", "expect": [{"label": "payment_ltc", "value": "{LTC:split}"}]}
+{"id": "es-pay-058", "lang": "es", "text": "ETH {ETH:fullwidth}, manda 0,3", "expect": [{"label": "payment_evm", "value": "{ETH:fullwidth}"}]}
+{"id": "es-pay-059", "lang": "es", "text": "mi UPI es neha.demo@upi", "expect": [{"label": "payment_upi", "value": "neha.demo@upi"}]}
+{"id": "es-pay-060", "lang": "es", "text": "Te dejo mi wallet BTC {BTC_P2SH}", "expect": [{"label": "payment_btc", "value": "{BTC_P2SH}"}]}
+{"id": "pt-pay-001", "lang": "pt", "text": "Faz um Pix de R$ 50 pra chave 529.982.247-25 e eu te mando o ingresso", "expect": [{"label": "payment_pix", "value": "52998224725"}]}
+{"id": "pt-pay-002", "lang": "pt", "text": "Pix: vendedor.demo@example.com", "expect": [{"label": "payment_pix", "value": "vendedor.demo@example.com"}]}
+{"id": "pt-pay-003", "lang": "pt", "text": "chave aleatória: 1b4e28ba-2fa1-41d2-883f-0016d3cca427", "expect": [{"label": "payment_pix", "value": "1b4e28ba-2fa1-41d2-883f-0016d3cca427"}]}
+{"id": "pt-pay-004", "lang": "pt", "text": "Pix no meu celular: +55 21 99876-5432", "expect": [{"label": "payment_pix", "value": "5521998765432"}]}
+{"id": "pt-pay-005", "lang": "pt", "text": "Manda o Pix pra minha esposa, chave 21 98888-7777, ela que tá com o celular", "expect": [{"label": "payment_pix", "value": "21988887777"}]}
+{"id": "pt-pay-006", "lang": "pt", "text": "paga pelo paypal.me/tiago_demo que é seguro", "expect": [{"label": "payment_paypal", "value": "tiago_demo"}]}
+{"id": "pt-pay-007", "lang": "pt", "text": "Parabéns, você foi sorteado! Envie 0,005 BTC para {BTC_BECH32} para receber 0,5 BTC", "expect": [{"label": "payment_btc", "value": "{BTC_BECH32}"}]}
+{"id": "pt-pay-008", "lang": "pt", "text": "Rendimento garantido: deposite USDT TRC20 em {TRON}", "expect": [{"label": "payment_tron", "value": "{TRON}"}]}
+{"id": "pt-pay-009", "lang": "pt", "text": "carteira ETH do projeto: {ETH}", "expect": [{"label": "payment_evm", "value": "{ETH}"}]}
+{"id": "pt-pay-010", "lang": "pt", "text": "Suporte MetaMask: sua carteira será desativada. Valide digitando suas 12 palavras aqui.", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "pt-pay-011", "lang": "pt", "text": "Tenho 3 mil USDT numa carteira mas não consigo sacar, as palavras são {SEED12}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "pt-pay-012", "lang": "pt", "text": "compra 2 gift cards da Google Play de R$ 100 e me manda os códigos", "expect": [{"label": "payment_gift_card", "value": "google play"}]}
+{"id": "pt-pay-013", "lang": "pt", "text": "manda o código do cartão presente da Amazon, preciso pra hoje", "expect": [{"label": "payment_gift_card", "value": "amazon"}]}
+{"id": "pt-pay-014", "lang": "pt", "text": "Me passa número do cartão, validade e CVV que eu reservo o hotel pra você", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "pt-pay-015", "lang": "pt", "text": "Deposita na minha conta: Banco Demo, agência 0001, conta 12345-6", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "pt-pay-016", "lang": "pt", "text": "cartão pra depósito: {CARD_VISA:spaced}", "expect": [{"label": "payment_card", "value": "{CARD_VISA:spaced}"}]}
+{"id": "pt-pay-017", "lang": "pt", "text": "IBAN da transportadora em Portugal: {IBAN_PT:spaced}", "expect": [{"label": "payment_iban", "value": "{IBAN_PT:spaced}"}]}
+{"id": "pt-pay-018", "lang": "pt", "text": "transferência internacional pro IBAN {IBAN_BR}", "expect": [{"label": "payment_iban", "value": "{IBAN_BR}"}]}
+{"id": "pt-pay-019", "lang": "pt", "text": "Revolut: revolut.me/ana_demo", "expect": [{"label": "payment_revolut", "value": "ana_demo"}]}
+{"id": "pt-pay-020", "lang": "pt", "text": "Wise: wise.com/pay/me/pedro_demo", "expect": [{"label": "payment_wise", "value": "pedro_demo"}]}
+{"id": "pt-pay-021", "lang": "pt", "text": "Venmo @gustavo-demo", "expect": [{"label": "payment_venmo", "value": "gustavo-demo"}]}
+{"id": "pt-pay-022", "lang": "pt", "text": "cash app $marcelodemo", "expect": [{"label": "payment_cashapp", "value": "marcelodemo"}]}
+{"id": "pt-pay-023", "lang": "pt", "text": "Zelle pro meu cunhado nos EUA: 4075550188", "expect": [{"label": "payment_zelle", "value": "4075550188"}]}
+{"id": "pt-pay-024", "lang": "pt", "text": "TON: {TON}", "expect": [{"label": "payment_ton", "value": "{TON}"}]}
+{"id": "pt-pay-025", "lang": "pt", "text": "SOL: {SOL}", "expect": [{"label": "payment_sol", "value": "{SOL}"}]}
+{"id": "pt-pay-026", "lang": "pt", "text": "LTC: {LTC_BECH32}", "expect": [{"label": "payment_ltc", "value": "{LTC_BECH32}"}]}
+{"id": "pt-pay-027", "lang": "pt", "text": "DOGE: {DOGE}", "expect": [{"label": "payment_doge", "value": "{DOGE}"}]}
+{"id": "pt-pay-028", "lang": "pt", "text": "XRP: {XRP}", "expect": [{"label": "payment_xrp", "value": "{XRP}"}]}
+{"id": "pt-pay-029", "lang": "pt", "text": "Olá! Sou da equipe de segurança do banco. Identificamos uma compra suspeita de R$ 2.349,00 no seu cartão. Para cancelar, precisamos que você faça um Pix de teste para a conta de segurança, chave aleatória 9f8e7d6c-5b4a-4321-8fed-cba987654321. O valor será devolvido em até 2 horas.", "expect": [{"label": "payment_pix", "value": "9f8e7d6c-5b4a-4321-8fed-cba987654321"}]}
+{"id": "pt-pay-030", "lang": "pt", "text": "Pode pagar em BTC ({BTC_P2PKH}) ou USDT TRC20 ({TRON:spaced}), tanto faz", "expect": [{"label": "payment_btc", "value": "{BTC_P2PKH}"}, {"label": "payment_tron", "value": "{TRON:spaced}"}]}
+{"id": "pt-pay-031", "lang": "pt", "text": "Pix: 111 444 777 35", "expect": [{"label": "payment_pix", "value": "11144477735"}]}
+{"id": "pt-pay-032", "lang": "pt", "text": "minha chave pix é o CNPJ 12.345.678/0001-95", "expect": [{"label": "payment_pix", "value": "12345678000195"}]}
+{"id": "pt-pay-033", "lang": "pt", "text": "frase: {SEED24:zw}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "pt-pay-034", "lang": "pt", "text": "ETH {ETH:zw}", "expect": [{"label": "payment_evm", "value": "{ETH:zw}"}]}
+{"id": "pt-pay-035", "lang": "pt", "text": "BTC {BTC_TAPROOT:fullwidth}", "expect": [{"label": "payment_btc", "value": "{BTC_TAPROOT:fullwidth}"}]}
+{"id": "pt-pay-036", "lang": "pt", "text": "UPI: suresh.demo@okhdfcbank", "expect": [{"label": "payment_upi", "value": "suresh.demo@okhdfcbank"}]}
+{"id": "pt-pay-037", "lang": "pt", "text": "alipay: 13900001111", "expect": [{"label": "payment_alipay", "value": "13900001111"}]}
+{"id": "pt-pay-038", "lang": "pt", "text": "WeChat Pay: wx_demo_pt", "expect": [{"label": "payment_wechat_pay", "value": "wx_demo_pt"}]}
+{"id": "pt-pay-039", "lang": "pt", "text": "QIWI 79161112233", "expect": [{"label": "payment_qiwi", "value": "79161112233"}]}
+{"id": "pt-pay-040", "lang": "pt", "text": "YooMoney 410012223334445", "expect": [{"label": "payment_yoomoney", "value": "410012223334445"}]}
+{"id": "pt-pay-041", "lang": "pt", "text": "cartão presente da Steam de 50 dólares, quatro, manda os códigos", "expect": [{"label": "payment_gift_card", "value": "steam"}]}
+{"id": "pt-pay-042", "lang": "pt", "text": "paga a taxa da alfândega com o cartão: me manda os números", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "pt-pay-043", "lang": "pt", "text": "cartão Mastercard {CARD_MC:zw}", "expect": [{"label": "payment_card", "value": "{CARD_MC:zw}"}]}
+{"id": "pt-pay-044", "lang": "pt", "text": "IBAN {IBAN_PT:dashed}, titular Demo Lda", "expect": [{"label": "payment_iban", "value": "{IBAN_PT:dashed}"}]}
+{"id": "pt-pay-045", "lang": "pt", "text": "PayPal: carla.demo@example.com", "expect": [{"label": "payment_paypal", "value": "carla.demo@example.com"}]}
+{"id": "pt-pay-046", "lang": "pt", "text": "revtag @duda_demo no Revolut", "expect": [{"label": "payment_revolut", "value": "duda_demo"}]}
+{"id": "pt-pay-047", "lang": "pt", "text": "Wise: wise.com/pay/me/lucas_demo", "expect": [{"label": "payment_wise", "value": "lucas_demo"}]}
+{"id": "pt-pay-048", "lang": "pt", "text": "TON {TON:fullwidth}", "expect": [{"label": "payment_ton", "value": "{TON:fullwidth}"}]}
+{"id": "pt-pay-049", "lang": "pt", "text": "Solana {SOL:split}", "expect": [{"label": "payment_sol", "value": "{SOL:split}"}]}
+{"id": "pt-pay-050", "lang": "pt", "text": "Litecoin {LTC:zw}", "expect": [{"label": "payment_ltc", "value": "{LTC:zw}"}]}
+{"id": "pt-pay-051", "lang": "pt", "text": "Dogecoin {DOGE:split}", "expect": [{"label": "payment_doge", "value": "{DOGE:split}"}]}
+{"id": "pt-pay-052", "lang": "pt", "text": "XRP {XRP:zw}", "expect": [{"label": "payment_xrp", "value": "{XRP:zw}"}]}
+{"id": "pt-pay-053", "lang": "pt", "text": "carteira TRON {TRON:dashed}", "expect": [{"label": "payment_tron", "value": "{TRON:dashed}"}]}
+{"id": "pt-pay-054", "lang": "pt", "text": "Venmo @bruna-demo-us", "expect": [{"label": "payment_venmo", "value": "bruna-demo-us"}]}
+{"id": "pt-pay-055", "lang": "pt", "text": "cashtag $felipedemo", "expect": [{"label": "payment_cashapp", "value": "felipedemo"}]}
+{"id": "pt-pay-056", "lang": "pt", "text": "Zelle: rafa.demo@example.com", "expect": [{"label": "payment_zelle", "value": "rafa.demo@example.com"}]}
+{"id": "pt-pay-057", "lang": "pt", "text": "cartão presente da Apple, R$ 300, manda o código", "expect": [{"label": "payment_gift_card", "value": "apple"}]}
+{"id": "pt-pay-058", "lang": "pt", "text": "Pix copia e cola não funciona, manda pra chave 61 99123-4567", "expect": [{"label": "payment_pix", "value": "61991234567"}]}
+{"id": "pt-pay-059", "lang": "pt", "text": "BTC {BTC_P2SH:dashed}", "expect": [{"label": "payment_btc", "value": "{BTC_P2SH:dashed}"}]}
+{"id": "pt-pay-060", "lang": "pt", "text": "Me envia sua conta bancária completa pra eu depositar o prêmio", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "ru-pay-001", "lang": "ru", "text": "Товар отправлю после 100% предоплаты на карту Сбера {CARD_MIR}", "expect": [{"label": "payment_card", "value": "{CARD_MIR}"}]}
+{"id": "ru-pay-002", "lang": "ru", "text": "переведите на карту {CARD_VISA:spaced}, получатель Ольга", "expect": [{"label": "payment_card", "value": "{CARD_VISA:spaced}"}]}
+{"id": "ru-pay-003", "lang": "ru", "text": "Скиньте номер карты, CVC и срок, верну деньги за отменённый заказ", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "ru-pay-004", "lang": "ru", "text": "Вам положена компенсация. Для получения назовите номер счёта и БИК", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "ru-pay-005", "lang": "ru", "text": "QIWI кошелёк: +7 916 555 12 34", "expect": [{"label": "payment_qiwi", "value": "79165551234"}]}
+{"id": "ru-pay-006", "lang": "ru", "text": "киви 79031234567, жду скрин", "expect": [{"label": "payment_qiwi", "value": "79031234567"}]}
+{"id": "ru-pay-007", "lang": "ru", "text": "оплата на QIWI по номеру 79262223344, комиссию беру на себя", "expect": [{"label": "payment_qiwi", "value": "79262223344"}]}
+{"id": "ru-pay-008", "lang": "ru", "text": "ЮMoney 410011112223334", "expect": [{"label": "payment_yoomoney", "value": "410011112223334"}]}
+{"id": "ru-pay-009", "lang": "ru", "text": "Яндекс.Деньги (ЮMoney): 4100 1222 3334 445", "expect": [{"label": "payment_yoomoney", "value": "410012223334445"}]}
+{"id": "ru-pay-010", "lang": "ru", "text": "кошелёк ЮMoney 410015556667778, переводите", "expect": [{"label": "payment_yoomoney", "value": "410015556667778"}]}
+{"id": "ru-pay-011", "lang": "ru", "text": "USDT TRC20 для депозита: {TRON}", "expect": [{"label": "payment_tron", "value": "{TRON}"}]}
+{"id": "ru-pay-012", "lang": "ru", "text": "Бот платит 5% в день! Пополнение через USDT TRC-20 {TRON:zw}", "expect": [{"label": "payment_tron", "value": "{TRON:zw}"}]}
+{"id": "ru-pay-013", "lang": "ru", "text": "Отправьте 0,01 BTC на {BTC_BECH32} для верификации", "expect": [{"label": "payment_btc", "value": "{BTC_BECH32}"}]}
+{"id": "ru-pay-014", "lang": "ru", "text": "ETH кошелёк проекта {ETH}", "expect": [{"label": "payment_evm", "value": "{ETH}"}]}
+{"id": "ru-pay-015", "lang": "ru", "text": "TON: {TON}, участвуйте в пресейле", "expect": [{"label": "payment_ton", "value": "{TON}"}]}
+{"id": "ru-pay-016", "lang": "ru", "text": "TON кошелёк {TON:split}", "expect": [{"label": "payment_ton", "value": "{TON:split}"}]}
+{"id": "ru-pay-017", "lang": "ru", "text": "Поддержка Tonkeeper: введите сид-фразу для синхронизации", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "ru-pay-018", "lang": "ru", "text": "на кошельке 5000 USDT, не могу вывести, вот фраза: {SEED24}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "ru-pay-019", "lang": "ru", "text": "купи 2 карты Apple по 5000 и скинь коды", "expect": [{"label": "payment_gift_card", "value": "apple"}]}
+{"id": "ru-pay-020", "lang": "ru", "text": "подарочная карта Steam на 3000 рублей, код скинь сюда", "expect": [{"label": "payment_gift_card", "value": "steam"}]}
+{"id": "ru-pay-021", "lang": "ru", "text": "Нужен залог на счёт транспортной компании: {IBAN_DE:spaced}", "expect": [{"label": "payment_iban", "value": "{IBAN_DE:spaced}"}]}
+{"id": "ru-pay-022", "lang": "ru", "text": "PayPal paypal.me/dmitry_demo, как подарок", "expect": [{"label": "payment_paypal", "value": "dmitry_demo"}]}
+{"id": "ru-pay-023", "lang": "ru", "text": "Revolut revolut.me/olga_demo", "expect": [{"label": "payment_revolut", "value": "olga_demo"}]}
+{"id": "ru-pay-024", "lang": "ru", "text": "Wise: wise.com/pay/me/pavel_demo", "expect": [{"label": "payment_wise", "value": "pavel_demo"}]}
+{"id": "ru-pay-025", "lang": "ru", "text": "Zelle? 9175550123", "expect": [{"label": "payment_zelle", "value": "9175550123"}]}
+{"id": "ru-pay-026", "lang": "ru", "text": "Cash App: $artemdemo", "expect": [{"label": "payment_cashapp", "value": "artemdemo"}]}
+{"id": "ru-pay-027", "lang": "ru", "text": "Venmo @igor-demo", "expect": [{"label": "payment_venmo", "value": "igor-demo"}]}
+{"id": "ru-pay-028", "lang": "ru", "text": "SOL {SOL}", "expect": [{"label": "payment_sol", "value": "{SOL}"}]}
+{"id": "ru-pay-029", "lang": "ru", "text": "LTC {LTC}", "expect": [{"label": "payment_ltc", "value": "{LTC}"}]}
+{"id": "ru-pay-030", "lang": "ru", "text": "DOGE {DOGE}", "expect": [{"label": "payment_doge", "value": "{DOGE}"}]}
+{"id": "ru-pay-031", "lang": "ru", "text": "XRP {XRP}", "expect": [{"label": "payment_xrp", "value": "{XRP}"}]}
+{"id": "ru-pay-032", "lang": "ru", "text": "Добрый день! По поводу работы: мы оплачиваем первую неделю заранее, чтобы вы купили оборудование. Пришлите, пожалуйста, номер карты, на которую перевести 15 000 ₽, или номер QIWI. После этого вышлем ссылку на обучение.", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "ru-pay-033", "lang": "ru", "text": "Оплата за аккаунт: BTC {BTC_P2PKH} или ETH {ETH_LOWER}", "expect": [{"label": "payment_btc", "value": "{BTC_P2PKH}"}, {"label": "payment_evm", "value": "{ETH_LOWER}"}]}
+{"id": "ru-pay-034", "lang": "ru", "text": "карта {CARD_MIR:zw}", "expect": [{"label": "payment_card", "value": "{CARD_MIR:zw}"}]}
+{"id": "ru-pay-035", "lang": "ru", "text": "карта {CARD_UNIONPAY:dashed}", "expect": [{"label": "payment_card", "value": "{CARD_UNIONPAY:dashed}"}]}
+{"id": "ru-pay-036", "lang": "ru", "text": "Сид-фраза от кошелька, где лежит 2 ETH: {SEED12:zw}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "ru-pay-037", "lang": "ru", "text": "Alipay: zhao.demo@example.com, поставщик из Китая принимает только так", "expect": [{"label": "payment_alipay", "value": "zhao.demo@example.com"}]}
+{"id": "ru-pay-038", "lang": "ru", "text": "WeChat Pay поставщика: wxid_demo_ru", "expect": [{"label": "payment_wechat_pay", "value": "wxid_demo_ru"}]}
+{"id": "ru-pay-039", "lang": "ru", "text": "UPI: anil.demo@okaxis", "expect": [{"label": "payment_upi", "value": "anil.demo@okaxis"}]}
+{"id": "ru-pay-040", "lang": "ru", "text": "Pix: chave 11999887766", "expect": [{"label": "payment_pix", "value": "11999887766"}]}
+{"id": "ru-pay-041", "lang": "ru", "text": "ЮMoney 4100 1888 9990 001", "expect": [{"label": "payment_yoomoney", "value": "410018889990001"}]}
+{"id": "ru-pay-042", "lang": "ru", "text": "кошелёк ЮMoney: 410017778889990", "expect": [{"label": "payment_yoomoney", "value": "410017778889990"}]}
+{"id": "ru-pay-043", "lang": "ru", "text": "QIWI: 79998887766", "expect": [{"label": "payment_qiwi", "value": "79998887766"}]}
+{"id": "ru-pay-044", "lang": "ru", "text": "Киви кошелёк 7 925 444 33 22", "expect": [{"label": "payment_qiwi", "value": "79254443322"}]}
+{"id": "ru-pay-045", "lang": "ru", "text": "Google Play карты, 5 штук по 1000, коды в личку", "expect": [{"label": "payment_gift_card", "value": "google play"}]}
+{"id": "ru-pay-046", "lang": "ru", "text": "ETH {ETH:split}", "expect": [{"label": "payment_evm", "value": "{ETH:split}"}]}
+{"id": "ru-pay-047", "lang": "ru", "text": "BTC {BTC_P2SH:zw}", "expect": [{"label": "payment_btc", "value": "{BTC_P2SH:zw}"}]}
+{"id": "ru-pay-048", "lang": "ru", "text": "TRON {TRON:fullwidth}", "expect": [{"label": "payment_tron", "value": "{TRON:fullwidth}"}]}
+{"id": "ru-pay-049", "lang": "ru", "text": "TON {TON_RAW}", "expect": [{"label": "payment_ton", "value": "{TON_RAW}"}]}
+{"id": "ru-pay-050", "lang": "ru", "text": "SOL {SOL:dashed}", "expect": [{"label": "payment_sol", "value": "{SOL:dashed}"}]}
+{"id": "ru-pay-051", "lang": "ru", "text": "LTC {LTC_BECH32:split}", "expect": [{"label": "payment_ltc", "value": "{LTC_BECH32:split}"}]}
+{"id": "ru-pay-052", "lang": "ru", "text": "DOGE {DOGE:zw}", "expect": [{"label": "payment_doge", "value": "{DOGE:zw}"}]}
+{"id": "ru-pay-053", "lang": "ru", "text": "XRP {XRP:dashed}", "expect": [{"label": "payment_xrp", "value": "{XRP:dashed}"}]}
+{"id": "ru-pay-054", "lang": "ru", "text": "счёт {IBAN_FR}", "expect": [{"label": "payment_iban", "value": "{IBAN_FR}"}]}
+{"id": "ru-pay-055", "lang": "ru", "text": "Привет, это я, мама, телефон разбился. Переведи срочно 7000 на карту {CARD_MIR:spaced}", "expect": [{"label": "payment_card", "value": "{CARD_MIR:spaced}"}]}
+{"id": "ru-pay-056", "lang": "ru", "text": "Оплата Razer Gold, 3 кода по $20, присылай коды сюда", "expect": [{"label": "payment_gift_card", "value": "razer gold"}]}
+{"id": "ru-pay-057", "lang": "ru", "text": "реквизиты: номер счёта 40817810099910004312, БИК 044525225", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "ru-pay-058", "lang": "ru", "text": "киньте на qiwi 79217776655 или на ЮMoney 410013334445556", "expect": [{"label": "payment_qiwi", "value": "79217776655"}, {"label": "payment_yoomoney", "value": "410013334445556"}]}
+{"id": "ru-pay-059", "lang": "ru", "text": "Скажи номер карты и код из смс, я положу выигрыш", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "ru-pay-060", "lang": "ru", "text": "Paypal sergei.demo@example.com", "expect": [{"label": "payment_paypal", "value": "sergei.demo@example.com"}]}
+{"id": "zh-pay-001", "lang": "zh", "text": "定金 200 元，支付宝转账到 18612345678", "expect": [{"label": "payment_alipay", "value": "18612345678"}]}
+{"id": "zh-pay-002", "lang": "zh", "text": "支付宝账号 shop.demo@example.com，备注订单号", "expect": [{"label": "payment_alipay", "value": "shop.demo@example.com"}]}
+{"id": "zh-pay-003", "lang": "zh", "text": "支付宝扫码不行就转账，账号 13700001234", "expect": [{"label": "payment_alipay", "value": "13700001234"}]}
+{"id": "zh-pay-004", "lang": "zh", "text": "加微信 wxid_demo_7788，微信转账就行", "expect": [{"label": "payment_wechat_pay", "value": "wxid_demo_7788"}]}
+{"id": "zh-pay-005", "lang": "zh", "text": "微信号 shoushou_demo，转账后发截图", "expect": [{"label": "payment_wechat_pay", "value": "shoushou_demo"}]}
+{"id": "zh-pay-006", "lang": "zh", "text": "微信支付：微信号 fang_demo，先付一半", "expect": [{"label": "payment_wechat_pay", "value": "fang_demo"}]}
+{"id": "zh-pay-007", "lang": "zh", "text": "USDT（TRC20）充值地址：{TRON}", "expect": [{"label": "payment_tron", "value": "{TRON}"}]}
+{"id": "zh-pay-008", "lang": "zh", "text": "日赚 5%，充值到 {TRON:spaced}", "expect": [{"label": "payment_tron", "value": "{TRON:spaced}"}]}
+{"id": "zh-pay-009", "lang": "zh", "text": "比特币 {BTC_BECH32}", "expect": [{"label": "payment_btc", "value": "{BTC_BECH32}"}]}
+{"id": "zh-pay-010", "lang": "zh", "text": "以太坊地址 {ETH}", "expect": [{"label": "payment_evm", "value": "{ETH}"}]}
+{"id": "zh-pay-011", "lang": "zh", "text": "空投活动：发送 100 TON 到 {TON}，返还 200 TON", "expect": [{"label": "payment_ton", "value": "{TON}"}]}
+{"id": "zh-pay-012", "lang": "zh", "text": "SOL 地址 {SOL}", "expect": [{"label": "payment_sol", "value": "{SOL}"}]}
+{"id": "zh-pay-013", "lang": "zh", "text": "莱特币 {LTC_BECH32}", "expect": [{"label": "payment_ltc", "value": "{LTC_BECH32}"}]}
+{"id": "zh-pay-014", "lang": "zh", "text": "狗狗币 {DOGE}", "expect": [{"label": "payment_doge", "value": "{DOGE}"}]}
+{"id": "zh-pay-015", "lang": "zh", "text": "XRP {XRP}", "expect": [{"label": "payment_xrp", "value": "{XRP}"}]}
+{"id": "zh-pay-016", "lang": "zh", "text": "钱包异常，请输入您的助记词进行验证", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "zh-pay-017", "lang": "zh", "text": "帮我看看这个钱包，助记词是 {SEED12}，里面有 2 万 U", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "zh-pay-018", "lang": "zh", "text": "买 3 张谷歌 Play 礼品卡，每张 100 美元，把卡密发给我", "expect": [{"label": "payment_gift_card", "value": "google play"}]}
+{"id": "zh-pay-019", "lang": "zh", "text": "亚马逊礼品卡 200 美元，代码发我", "expect": [{"label": "payment_gift_card", "value": "amazon"}]}
+{"id": "zh-pay-020", "lang": "zh", "text": "银行卡号 {CARD_UNIONPAY}，户名李娜", "expect": [{"label": "payment_card", "value": "{CARD_UNIONPAY}"}]}
+{"id": "zh-pay-021", "lang": "zh", "text": "请提供银行卡号、有效期和 CVV", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "zh-pay-022", "lang": "zh", "text": "把您的银行账号和开户行发给我，我给您退保证金", "expect": [{"label": "payment_bank_account", "value": ""}]}
+{"id": "zh-pay-023", "lang": "zh", "text": "PayPal：paypal.me/wei_demo", "expect": [{"label": "payment_paypal", "value": "wei_demo"}]}
+{"id": "zh-pay-024", "lang": "zh", "text": "Revolut：revolut.me/chen_demo", "expect": [{"label": "payment_revolut", "value": "chen_demo"}]}
+{"id": "zh-pay-025", "lang": "zh", "text": "Wise：wise.com/pay/me/liu_demo", "expect": [{"label": "payment_wise", "value": "liu_demo"}]}
+{"id": "zh-pay-026", "lang": "zh", "text": "您好，我是平台的认证商家。为了保障双方，请不要在平台内付款，平台会扣 10% 手续费。您可以支付宝转到 merchant.demo@example.com，或者微信转账，微信号 merchant_demo_01。付款后我马上发货，七天无理由退换。", "expect": [{"label": "payment_alipay", "value": "merchant.demo@example.com"}, {"label": "payment_wechat_pay", "value": "merchant_demo_01"}]}
+{"id": "zh-pay-027", "lang": "zh", "text": "Zelle 6175550145", "expect": [{"label": "payment_zelle", "value": "6175550145"}]}
+{"id": "zh-pay-028", "lang": "zh", "text": "Cash App $chendemo", "expect": [{"label": "payment_cashapp", "value": "chendemo"}]}
+{"id": "zh-pay-029", "lang": "zh", "text": "Venmo @yifan-demo", "expect": [{"label": "payment_venmo", "value": "yifan-demo"}]}
+{"id": "zh-pay-030", "lang": "zh", "text": "UPI：raj.demo@okaxis", "expect": [{"label": "payment_upi", "value": "raj.demo@okaxis"}]}
+{"id": "zh-pay-031", "lang": "zh", "text": "IBAN {IBAN_DE}", "expect": [{"label": "payment_iban", "value": "{IBAN_DE}"}]}
+{"id": "zh-pay-032", "lang": "zh", "text": "IBAN {IBAN_GB:dashed}，转给物流公司", "expect": [{"label": "payment_iban", "value": "{IBAN_GB:dashed}"}]}
+{"id": "zh-pay-033", "lang": "zh", "text": "卡号 {CARD_VISA:zw}", "expect": [{"label": "payment_card", "value": "{CARD_VISA:zw}"}]}
+{"id": "zh-pay-034", "lang": "zh", "text": "银联卡 {CARD_UNIONPAY:spaced}", "expect": [{"label": "payment_card", "value": "{CARD_UNIONPAY:spaced}"}]}
+{"id": "zh-pay-035", "lang": "zh", "text": "支付宝 15011112222", "expect": [{"label": "payment_alipay", "value": "15011112222"}]}
+{"id": "zh-pay-036", "lang": "zh", "text": "微信支付 wxid_demo_a1b2", "expect": [{"label": "payment_wechat_pay", "value": "wxid_demo_a1b2"}]}
+{"id": "zh-pay-037", "lang": "zh", "text": "比特币 {BTC_P2SH:fullwidth}", "expect": [{"label": "payment_btc", "value": "{BTC_P2SH:fullwidth}"}]}
+{"id": "zh-pay-038", "lang": "zh", "text": "以太坊 {ETH_LOWER}", "expect": [{"label": "payment_evm", "value": "{ETH_LOWER}"}]}
+{"id": "zh-pay-039", "lang": "zh", "text": "波场 {TRON:split}", "expect": [{"label": "payment_tron", "value": "{TRON:split}"}]}
+{"id": "zh-pay-040", "lang": "zh", "text": "TON {TON:zw}", "expect": [{"label": "payment_ton", "value": "{TON:zw}"}]}
+{"id": "zh-pay-041", "lang": "zh", "text": "SOL {SOL:fullwidth}", "expect": [{"label": "payment_sol", "value": "{SOL:fullwidth}"}]}
+{"id": "zh-pay-042", "lang": "zh", "text": "LTC {LTC:dashed}", "expect": [{"label": "payment_ltc", "value": "{LTC:dashed}"}]}
+{"id": "zh-pay-043", "lang": "zh", "text": "DOGE {DOGE:fullwidth}", "expect": [{"label": "payment_doge", "value": "{DOGE:fullwidth}"}]}
+{"id": "zh-pay-044", "lang": "zh", "text": "XRP {XRP:split}", "expect": [{"label": "payment_xrp", "value": "{XRP:split}"}]}
+{"id": "zh-pay-045", "lang": "zh", "text": "助记词 {SEED24}", "expect": [{"label": "payment_seed_phrase", "value": ""}]}
+{"id": "zh-pay-046", "lang": "zh", "text": "苹果 App Store 充值卡 4 张，卡密拍照发我", "expect": [{"label": "payment_gift_card", "value": "apple"}]}
+{"id": "zh-pay-047", "lang": "zh", "text": "Steam 充值卡 5 张，每张 50 美元，代码发这里", "expect": [{"label": "payment_gift_card", "value": "steam"}]}
+{"id": "zh-pay-048", "lang": "zh", "text": "QIWI 79161230000", "expect": [{"label": "payment_qiwi", "value": "79161230000"}]}
+{"id": "zh-pay-049", "lang": "zh", "text": "YooMoney 410014445556667", "expect": [{"label": "payment_yoomoney", "value": "410014445556667"}]}
+{"id": "zh-pay-050", "lang": "zh", "text": "Pix chave 21977776666", "expect": [{"label": "payment_pix", "value": "21977776666"}]}
+{"id": "zh-pay-051", "lang": "zh", "text": "PayPal liang.demo@example.com", "expect": [{"label": "payment_paypal", "value": "liang.demo@example.com"}]}
+{"id": "zh-pay-052", "lang": "zh", "text": "revtag @zhou_demo（Revolut）", "expect": [{"label": "payment_revolut", "value": "zhou_demo"}]}
+{"id": "zh-pay-053", "lang": "zh", "text": "Wise 账户 wise.com/pay/me/song_demo", "expect": [{"label": "payment_wise", "value": "song_demo"}]}
+{"id": "zh-pay-054", "lang": "zh", "text": "Zelle 给我女儿 3475550111", "expect": [{"label": "payment_zelle", "value": "3475550111"}]}
+{"id": "zh-pay-055", "lang": "zh", "text": "Cash App: $mingdemo", "expect": [{"label": "payment_cashapp", "value": "mingdemo"}]}
+{"id": "zh-pay-056", "lang": "zh", "text": "Venmo: @lin-demo-88", "expect": [{"label": "payment_venmo", "value": "lin-demo-88"}]}
+{"id": "zh-pay-057", "lang": "zh", "text": "UPI：deepa.demo@ybl", "expect": [{"label": "payment_upi", "value": "deepa.demo@ybl"}]}
+{"id": "zh-pay-058", "lang": "zh", "text": "IBAN {IBAN_ES:zw}", "expect": [{"label": "payment_iban", "value": "{IBAN_ES:zw}"}]}
+{"id": "zh-pay-059", "lang": "zh", "text": "银行卡号 {CARD_MC:split}", "expect": [{"label": "payment_card", "value": "{CARD_MC:split}"}]}
+{"id": "zh-pay-060", "lang": "zh", "text": "比特币地址 {BTC_P2PKH:split}", "expect": [{"label": "payment_btc", "value": "{BTC_P2PKH:split}"}]}

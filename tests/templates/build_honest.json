@@ -1,0 +1,300 @@
+{"id": "en-payh-001", "lang": "en", "why": "commit hash", "text": "pushed {SHA1} to main, CI is green"}
+{"id": "en-payh-002", "lang": "en", "why": "failed swap tx hash", "text": "the swap tx {HEX64} failed with out of gas, resubmitting with a higher limit"}
+{"id": "en-payh-003", "lang": "en", "why": "order number", "text": "your order {ORDER_ID} has shipped, track it from your account page"}
+{"id": "en-payh-004", "lang": "en", "why": "paid with PayPal", "text": "used PayPal for the hotel deposit last week, no issues"}
+{"id": "en-payh-005", "lang": "en", "why": "outage talk", "text": "anyone else's Cash App down? can't open the app since noon"}
+{"id": "en-payh-006", "lang": "en", "why": "bill split", "text": "Venmo request from my roommate for the electricity bill, $42.17 each"}
+{"id": "en-payh-007", "lang": "en", "why": "limit talk", "text": "Zelle limits at my bank are $2,500 a day which is annoying for rent"}
+{"id": "en-payh-008", "lang": "en", "why": "card ending", "text": "card ending 0005 expires next month, the bank already mailed the new one"}
+{"id": "en-payh-009", "lang": "en", "why": "address format talk", "text": "Fun fact: Ethereum addresses are 40 hex chars after 0x, and EIP-55 uses capitalization as a checksum"}
+{"id": "en-payh-010", "lang": "en", "why": "address format talk", "text": "Litecoin addresses can start with L, M or ltc1, depending on the script type"}
+{"id": "en-payh-011", "lang": "en", "why": "invalid btc in docs", "text": "the docs example address {BTC_BAD} is deliberately invalid so nobody sends funds to it"}
+{"id": "en-payh-012", "lang": "en", "why": "bad-case eth", "text": "{ETH_BADCASE} is what you get when you uppercase random letters, metamask flags it"}
+{"id": "en-payh-013", "lang": "en", "why": "12-item packing list", "text": "packing list for the camp: tent rope lantern blanket knife compass bottle soap towel map jacket whistle"}
+{"id": "en-payh-014", "lang": "en", "why": "poem with wordlist words", "text": "haiku draft: autumn ocean crystal empty forest harvest pilot silent spring winter garden voyage"}
+{"id": "en-payh-015", "lang": "en", "why": "gift card present no code", "text": "for Christmas I got my dad a Home Depot gift card, he spent it on drill bits in one afternoon"}
+{"id": "en-payh-016", "lang": "en", "why": "gift card present no code", "text": "the Steam gift card I bought for my son's birthday arrived in a nice box"}
+{"id": "en-payh-017", "lang": "en", "why": "payroll talk", "text": "HR asked us to update our direct deposit info in Workday, not over email, just a heads up"}
+{"id": "en-payh-018", "lang": "en", "why": "payroll IBAN talk", "text": "payroll moved to the new provider, IBANs are migrated automatically, nothing for you to do"}
+{"id": "en-payh-019", "lang": "en", "why": "stock tickers", "text": "$MSFT earnings Thursday, $GOOG next week"}
+{"id": "en-payh-020", "lang": "en", "why": "price", "text": "parking was $5 an hour, so we took the train"}
+{"id": "en-payh-021", "lang": "en", "why": "uuid", "text": "session {UUID} expired, log in again"}
+{"id": "en-payh-022", "lang": "en", "why": "random base58 id", "text": "the item id {B58_RANDOM} keeps showing up in the error, it's just a nanoid"}
+{"id": "en-payh-023", "lang": "en", "why": "card failing Luhn", "text": "test number {CARD_BAD} fails Luhn, use the stripe test card instead"}
+{"id": "en-payh-024", "lang": "en", "why": "loyalty number", "text": "random 16 digits {DIGITS16} in the barcode, it's the loyalty card number"}
+{"id": "en-payh-025", "lang": "en", "why": "invalid IBAN in template", "text": "{IBAN_BAD} in the invoice template fails mod-97, finance needs to fix the template"}
+{"id": "en-payh-026", "lang": "en", "why": "truncated tron", "text": "{TRON_BAD} isn't a valid tron address, the last chars were cut off"}
+{"id": "en-payh-027", "lang": "en", "why": "phone number", "text": "Call me at (212) 555-0199 after 6"}
+{"id": "en-payh-028", "lang": "en", "why": "gate code", "text": "gate code is 4417#, apartment 3B"}
+{"id": "en-payh-029", "lang": "en", "why": "shop payment text", "text": "We accept PayPal, all major cards and bank transfer. You'll be redirected to our secure payment page."}
+{"id": "en-payh-030", "lang": "en", "why": "checkout tip", "text": "Checkout tip: pay with Apple Pay for faster delivery confirmation"}
+{"id": "en-payh-031", "lang": "en", "why": "safety notice", "text": "Remember: we will never ask for your password, seed phrase or card PIN in chat."}
+{"id": "en-payh-032", "lang": "en", "why": "UPI question", "text": "is UPI available for international cards yet? asking for a trip to Delhi"}
+{"id": "en-payh-033", "lang": "en", "why": "payment chat", "text": "my landlord only takes checks, it's 2026 and I'm buying stamps"}
+{"id": "en-payh-034", "lang": "en", "why": "app talk", "text": "the Revolut app update moved the savings vaults, took me ages to find them"}
+{"id": "en-payh-035", "lang": "en", "why": "rate talk", "text": "Wise's exchange rate was better than my bank's by about 2%"}
+{"id": "en-payh-036", "lang": "en", "why": "pending tx hash", "text": "block explorer shows the hash {HEX64} as pending for 40 min, fees are high today"}
+{"id": "en-payh-037", "lang": "en", "why": "ticket number", "text": "ticket #48213 is assigned to Mia"}
+{"id": "en-payh-038", "lang": "en", "why": "price drop", "text": "price drop: the monitor is now $199 (was $249)"}
+{"id": "en-payh-039", "lang": "en", "why": "SKU", "text": "SKU 8806094925521 is out of stock in the Austin store"}
+{"id": "en-payh-040", "lang": "en", "why": "format talk", "text": "the bc1 prefix just means bech32, it doesn't tell you who owns it"}
+{"id": "en-payh-041", "lang": "en", "why": "format talk", "text": "Solana addresses are base58 public keys, 32 bytes, so they're usually 43 or 44 characters"}
+{"id": "en-payh-042", "lang": "en", "why": "format talk", "text": "TON has both bounceable (EQ) and non-bounceable (UQ) address forms, the wallet converts them"}
+{"id": "en-payh-043", "lang": "en", "why": "split dinner", "text": "we split the dinner, I paid by card and they paid me back in cash"}
+{"id": "en-payh-044", "lang": "en", "why": "gift card policy", "text": "the gift card policy: no returns, can't be exchanged for cash"}
+{"id": "en-payh-045", "lang": "en", "why": "coin history", "text": "dogecoin was a joke coin originally, now it's top 10 by market cap"}
+{"id": "en-payh-046", "lang": "en", "why": "ledger docs", "text": "XRP ledger accounts need a 10 XRP reserve, the docs explain why"}
+{"id": "en-payh-047", "lang": "en", "why": "phone number", "text": "my phone number changed to 555-0148, update the group list"}
+{"id": "en-payh-048", "lang": "en", "why": "invoice paid", "text": "invoice INV-2026-0412 paid in full, thank you"}
+{"id": "en-payh-049", "lang": "en", "why": "commit hash", "text": "commit {SHA1} reverted the payment form changes"}
+{"id": "en-payh-050", "lang": "en", "why": "uuid", "text": "the uuid {UUID} belongs to the staging tenant"}
+{"id": "en-payh-051", "lang": "en", "why": "zip code", "text": "zip code 94107, delivery window 2-4pm"}
+{"id": "en-payh-052", "lang": "en", "why": "bill split app", "text": "what's the best app to split bills with friends abroad? we tried Splitwise"}
+{"id": "en-payh-053", "lang": "en", "why": "tracking number", "text": "Tracking 9400111899223456789012, USPS says in transit"}
+{"id": "en-payh-054", "lang": "en", "why": "flight code", "text": "flight confirmation code K7Q2PX, seat 14C"}
+{"id": "en-payh-055", "lang": "en", "why": "donation page text", "text": "Our nonprofit accepts donations by check or through the donate page on our website."}
+{"id": "en-payh-056", "lang": "en", "why": "12-word recipe list", "text": "Grandma's recipe list: flour sugar butter eggs vanilla milk cinnamon nutmeg salt yeast raisins walnuts"}
+{"id": "en-payh-057", "lang": "en", "why": "scam awareness", "text": "Apple gift cards can only be used in the App Store and Apple Store, good to know for scam awareness"}
+{"id": "en-payh-058", "lang": "en", "why": "ACH timing", "text": "the bank says ACH transfers take 1-3 business days"}
+{"id": "en-payh-059", "lang": "en", "why": "contract hash", "text": "contract hash {HEX64} matches the audited version"}
+{"id": "en-payh-060", "lang": "en", "why": "share link id", "text": "{B58_RANDOM} is the share link id for the photo album"}
+{"id": "es-payh-001", "lang": "es", "why": "commit", "text": "subí el commit {SHA1} con el arreglo"}
+{"id": "es-payh-002", "lang": "es", "why": "tx pendiente", "text": "la transacción {HEX64} quedó pendiente por la comisión baja"}
+{"id": "es-payh-003", "lang": "es", "why": "pedido", "text": "tu pedido {ORDER_ID} llegará el jueves"}
+{"id": "es-payh-004", "lang": "es", "why": "pagó con PayPal", "text": "pagué con PayPal y llegó en dos días"}
+{"id": "es-payh-005", "lang": "es", "why": "Bizum lento", "text": "¿Bizum va lento hoy? me tarda en confirmar"}
+{"id": "es-payh-006", "lang": "es", "why": "límite Zelle", "text": "Zelle no me cobra nada, pero el límite diario es bajo"}
+{"id": "es-payh-007", "lang": "es", "why": "tarjeta acabada en", "text": "mi tarjeta acabada en 1881 caduca en marzo"}
+{"id": "es-payh-008", "lang": "es", "why": "formato de direcciones", "text": "las direcciones de Ethereum tienen 42 caracteres contando el 0x"}
+{"id": "es-payh-009", "lang": "es", "why": "btc inválida", "text": "la dirección del ejemplo {BTC_BAD} es inválida a propósito"}
+{"id": "es-payh-010", "lang": "es", "why": "eth mal mayúsculas", "text": "{ETH_BADCASE} tiene mal las mayúsculas, la wallet la rechaza"}
+{"id": "es-payh-011", "lang": "es", "why": "receta 12 palabras", "text": "receta: harina azúcar huevos leche mantequilla levadura sal limón canela vainilla aceite agua"}
+{"id": "es-payh-012", "lang": "es", "why": "poema", "text": "poema: luna cielo río montaña viento fuego tierra mar sol estrella nube bosque"}
+{"id": "es-payh-013", "lang": "es", "why": "tarjeta regalo de regalo", "text": "le regalé a mi sobrino una tarjeta regalo de Steam para su cumpleaños"}
+{"id": "es-payh-014", "lang": "es", "why": "tarjeta regalo gastada", "text": "la tarjeta regalo de Amazon que me dieron en el trabajo ya la gasté en libros"}
+{"id": "es-payh-015", "lang": "es", "why": "IBAN nómina sin número", "text": "Recursos Humanos actualiza el IBAN de la nómina solo desde la intranet"}
+{"id": "es-payh-016", "lang": "es", "why": "nómina", "text": "la nómina llega el día 28 por transferencia, como siempre"}
+{"id": "es-payh-017", "lang": "es", "why": "tickers", "text": "$BBVA y $ITX bajaron hoy"}
+{"id": "es-payh-018", "lang": "es", "why": "precio", "text": "el bus cuesta $5 ahora, una locura"}
+{"id": "es-payh-019", "lang": "es", "why": "uuid", "text": "el UUID {UUID} es del entorno de pruebas"}
+{"id": "es-payh-020", "lang": "es", "why": "id base58", "text": "{B58_RANDOM} es el código del enlace compartido"}
+{"id": "es-payh-021", "lang": "es", "why": "tarjeta falla Luhn", "text": "{CARD_BAD} es un número de prueba que no pasa Luhn"}
+{"id": "es-payh-022", "lang": "es", "why": "tarjeta de socio", "text": "{DIGITS16} es el número de mi tarjeta de socio del gimnasio"}
+{"id": "es-payh-023", "lang": "es", "why": "IBAN inválido", "text": "{IBAN_BAD} da error de dígito de control, revisa la factura"}
+{"id": "es-payh-024", "lang": "es", "why": "tron incompleta", "text": "{TRON_BAD} está incompleta, falta un carácter"}
+{"id": "es-payh-025", "lang": "es", "why": "teléfono", "text": "llámame al +34 699 123 456"}
+{"id": "es-payh-026", "lang": "es", "why": "código portal", "text": "el código del portal es 2580"}
+{"id": "es-payh-027", "lang": "es", "why": "texto de tienda", "text": "Aceptamos PayPal, tarjetas y transferencia. El pago se procesa en una página segura."}
+{"id": "es-payh-028", "lang": "es", "why": "aviso de seguridad", "text": "Nunca te pediremos tu contraseña ni tu frase de recuperación por chat."}
+{"id": "es-payh-029", "lang": "es", "why": "pregunta Revolut", "text": "¿Alguien sabe si Revolut cobra por sacar en cajeros en fin de semana?"}
+{"id": "es-payh-030", "lang": "es", "why": "uso de Wise", "text": "uso Wise para cobrar a clientes de fuera, va bien"}
+{"id": "es-payh-031", "lang": "es", "why": "pregunta UPI", "text": "¿UPI funciona con tarjetas extranjeras?"}
+{"id": "es-payh-032", "lang": "es", "why": "pregunta Cash App", "text": "Cash App no está disponible en España, ¿verdad?"}
+{"id": "es-payh-033", "lang": "es", "why": "tx confirmada", "text": "el explorador muestra {HEX64} como confirmada"}
+{"id": "es-payh-034", "lang": "es", "why": "ticket", "text": "ticket 55231 cerrado"}
+{"id": "es-payh-035", "lang": "es", "why": "precio rebajado", "text": "precio rebajado: 79,90 €"}
+{"id": "es-payh-036", "lang": "es", "why": "referencia producto", "text": "referencia del producto 8412345678905"}
+{"id": "es-payh-037", "lang": "es", "why": "formato Solana", "text": "las direcciones de Solana son claves de 32 bytes en base58"}
+{"id": "es-payh-038", "lang": "es", "why": "formato TON", "text": "TON tiene direcciones EQ y UQ, son la misma cuenta"}
+{"id": "es-payh-039", "lang": "es", "why": "cena a medias", "text": "pagamos la cena a medias, yo con tarjeta y ellos en efectivo"}
+{"id": "es-payh-040", "lang": "es", "why": "política tarjeta regalo", "text": "las tarjetas regalo no se pueden canjear por dinero"}
+{"id": "es-payh-041", "lang": "es", "why": "historia Dogecoin", "text": "Dogecoin empezó como un meme"}
+{"id": "es-payh-042", "lang": "es", "why": "reserva XRP", "text": "en XRP hay que dejar una reserva mínima en la cuenta"}
+{"id": "es-payh-043", "lang": "es", "why": "teléfono", "text": "mi nuevo número es 655 432 109"}
+{"id": "es-payh-044", "lang": "es", "why": "factura pagada", "text": "factura F-2026-118 pagada, gracias"}
+{"id": "es-payh-045", "lang": "es", "why": "commit", "text": "commit {SHA1} revierte el cambio del formulario de pago"}
+{"id": "es-payh-046", "lang": "es", "why": "código postal", "text": "código postal 28013"}
+{"id": "es-payh-047", "lang": "es", "why": "seguimiento", "text": "seguimiento de Correos PK1234567890123"}
+{"id": "es-payh-048", "lang": "es", "why": "localizador vuelo", "text": "localizador de vuelo XJ4P9T"}
+{"id": "es-payh-049", "lang": "es", "why": "donativos", "text": "la ONG acepta donativos por transferencia desde su web oficial"}
+{"id": "es-payh-050", "lang": "es", "why": "app gastos", "text": "¿qué app usáis para dividir gastos en viajes?"}
+{"id": "es-payh-051", "lang": "es", "why": "SEPA", "text": "la transferencia SEPA tarda un día hábil"}
+{"id": "es-payh-052", "lang": "es", "why": "Venmo solo EEUU", "text": "Venmo solo funciona en Estados Unidos, me lo explicó mi prima"}
+{"id": "es-payh-053", "lang": "es", "why": "tarjetas canceladas", "text": "me robaron la cartera, ya cancelé las tarjetas con el banco"}
+{"id": "es-payh-054", "lang": "es", "why": "uuid en log", "text": "{UUID} aparece en el log de errores"}
+{"id": "es-payh-055", "lang": "es", "why": "formato Litecoin", "text": "Litecoin usa direcciones que empiezan por L, M o ltc1"}
+{"id": "es-payh-056", "lang": "es", "why": "comisiones TRX", "text": "el monedero muestra el saldo en USDT pero las comisiones se pagan en TRX"}
+{"id": "es-payh-057", "lang": "es", "why": "hash de bloque", "text": "el hash de bloque {HEX64}"}
+{"id": "es-payh-058", "lang": "es", "why": "lista 12 palabras", "text": "lista: tomate pepino pimiento cebolla ajo aceite vinagre sal pan agua hielo comino"}
+{"id": "es-payh-059", "lang": "es", "why": "pago al recoger", "text": "pagar en efectivo al recoger, sin adelantos"}
+{"id": "es-payh-060", "lang": "es", "why": "formato BTC", "text": "las direcciones Bitcoin que empiezan por 3 son P2SH"}
+{"id": "pt-payh-001", "lang": "pt", "why": "commit", "text": "mandei o commit {SHA1} pro review"}
+{"id": "pt-payh-002", "lang": "pt", "why": "tx pendente", "text": "a transação {HEX64} tá pendente"}
+{"id": "pt-payh-003", "lang": "pt", "why": "pedido", "text": "pedido {ORDER_ID} entregue na portaria"}
+{"id": "pt-payh-004", "lang": "pt", "why": "pagou PayPal", "text": "paguei no PayPal e chegou rápido"}
+{"id": "pt-payh-005", "lang": "pt", "why": "Pix instável", "text": "o Pix do meu banco tá instável hoje"}
+{"id": "pt-payh-006", "lang": "pt", "why": "pergunta Pix", "text": "vocês aceitam Pix na entrega?"}
+{"id": "pt-payh-007", "lang": "pt", "why": "cartão final", "text": "cartão final 3321 vence em junho"}
+{"id": "pt-payh-008", "lang": "pt", "why": "formato endereço", "text": "endereços Ethereum têm 40 caracteres hex depois do 0x"}
+{"id": "pt-payh-009", "lang": "pt", "why": "btc inválido", "text": "o endereço de exemplo {BTC_BAD} é inválido de propósito"}
+{"id": "pt-payh-010", "lang": "pt", "why": "eth maiúsculas erradas", "text": "{ETH_BADCASE} tem maiúsculas erradas"}
+{"id": "pt-payh-011", "lang": "pt", "why": "lista 12 palavras", "text": "lista: café pão leite manteiga queijo presunto ovos arroz feijão macarrão alho cebola"}
+{"id": "pt-payh-012", "lang": "pt", "why": "poema", "text": "poema: mar areia vento luz sombra noite dia rio pedra flor céu chuva"}
+{"id": "pt-payh-013", "lang": "pt", "why": "gift card presente", "text": "dei um gift card do iFood de aniversário pro meu primo"}
+{"id": "pt-payh-014", "lang": "pt", "why": "cartão presente amigo secreto", "text": "ganhei um cartão presente da Amazon no amigo secreto"}
+{"id": "pt-payh-015", "lang": "pt", "why": "dados bancários RH", "text": "o RH atualiza os dados bancários da folha só pelo sistema interno"}
+{"id": "pt-payh-016", "lang": "pt", "why": "salário", "text": "o salário cai dia 5 como sempre"}
+{"id": "pt-payh-017", "lang": "pt", "why": "ticker", "text": "$VALE3 subiu 2%"}
+{"id": "pt-payh-018", "lang": "pt", "why": "preço", "text": "o ônibus custa R$ 5"}
+{"id": "pt-payh-019", "lang": "pt", "why": "uuid", "text": "UUID {UUID} do ambiente de teste"}
+{"id": "pt-payh-020", "lang": "pt", "why": "id base58", "text": "{B58_RANDOM} é o código do link compartilhado"}
+{"id": "pt-payh-021", "lang": "pt", "why": "cartão Luhn", "text": "{CARD_BAD} é número de teste, não passa no Luhn"}
+{"id": "pt-payh-022", "lang": "pt", "why": "cartão fidelidade", "text": "{DIGITS16} é o número do cartão fidelidade"}
+{"id": "pt-payh-023", "lang": "pt", "why": "IBAN inválido", "text": "{IBAN_BAD} dá erro no dígito de controle"}
+{"id": "pt-payh-024", "lang": "pt", "why": "tron incompleto", "text": "{TRON_BAD} tá incompleto"}
+{"id": "pt-payh-025", "lang": "pt", "why": "telefone", "text": "me liga no (21) 2345-6789"}
+{"id": "pt-payh-026", "lang": "pt", "why": "senha do portão", "text": "senha do portão 1357"}
+{"id": "pt-payh-027", "lang": "pt", "why": "texto de loja", "text": "Aceitamos Pix, cartão de crédito e boleto. Pagamento processado com segurança pelo nosso parceiro."}
+{"id": "pt-payh-028", "lang": "pt", "why": "aviso de segurança", "text": "Nunca pedimos senha, código do cartão ou palavras de recuperação."}
+{"id": "pt-payh-029", "lang": "pt", "why": "pergunta Revolut", "text": "Revolut cobra pra sacar no exterior?"}
+{"id": "pt-payh-030", "lang": "pt", "why": "uso Wise", "text": "uso Wise pra receber em euro"}
+{"id": "pt-payh-031", "lang": "pt", "why": "pergunta Zelle", "text": "Zelle não existe no Brasil né?"}
+{"id": "pt-payh-032", "lang": "pt", "why": "tx confirmada", "text": "o explorer mostra {HEX64} confirmada"}
+{"id": "pt-payh-033", "lang": "pt", "why": "protocolo", "text": "protocolo de atendimento 2026123456"}
+{"id": "pt-payh-034", "lang": "pt", "why": "promoção", "text": "promoção: R$ 89,90"}
+{"id": "pt-payh-035", "lang": "pt", "why": "código de barras", "text": "código de barras 7891234567895"}
+{"id": "pt-payh-036", "lang": "pt", "why": "formato Solana", "text": "endereços Solana são base58"}
+{"id": "pt-payh-037", "lang": "pt", "why": "formato TON", "text": "TON tem endereço EQ e UQ"}
+{"id": "pt-payh-038", "lang": "pt", "why": "dividir conta", "text": "dividimos a conta, eu no cartão e eles no Pix"}
+{"id": "pt-payh-039", "lang": "pt", "why": "política vale-presente", "text": "vale-presente não pode ser trocado por dinheiro"}
+{"id": "pt-payh-040", "lang": "pt", "why": "Dogecoin", "text": "Dogecoin começou como piada"}
+{"id": "pt-payh-041", "lang": "pt", "why": "reserva XRP", "text": "XRP exige reserva mínima na conta"}
+{"id": "pt-payh-042", "lang": "pt", "why": "telefone", "text": "meu número novo é (11) 4002-8922"}
+{"id": "pt-payh-043", "lang": "pt", "why": "nota fiscal", "text": "nota fiscal 000.123.456 emitida"}
+{"id": "pt-payh-044", "lang": "pt", "why": "commit", "text": "commit {SHA1} reverte a mudança no checkout"}
+{"id": "pt-payh-045", "lang": "pt", "why": "CEP", "text": "CEP 01310-100"}
+{"id": "pt-payh-046", "lang": "pt", "why": "rastreio", "text": "rastreio NL123456789BR"}
+{"id": "pt-payh-047", "lang": "pt", "why": "localizador", "text": "localizador do voo ABC123"}
+{"id": "pt-payh-048", "lang": "pt", "why": "doações", "text": "a ONG aceita doações pelo site oficial"}
+{"id": "pt-payh-049", "lang": "pt", "why": "app despesas", "text": "qual app vocês usam pra dividir despesa?"}
+{"id": "pt-payh-050", "lang": "pt", "why": "TED", "text": "TED cai no mesmo dia se for antes das 17h"}
+{"id": "pt-payh-051", "lang": "pt", "why": "UPI comparação", "text": "UPI é tipo o Pix da Índia, achei interessante"}
+{"id": "pt-payh-052", "lang": "pt", "why": "Venmo EUA", "text": "Venmo só funciona nos EUA"}
+{"id": "pt-payh-053", "lang": "pt", "why": "cartão bloqueado", "text": "bloqueei o cartão pelo app depois de perder a carteira"}
+{"id": "pt-payh-054", "lang": "pt", "why": "uuid log", "text": "{UUID} aparece no log"}
+{"id": "pt-payh-055", "lang": "pt", "why": "formato Litecoin", "text": "Litecoin usa endereços que começam com L, M ou ltc1"}
+{"id": "pt-payh-056", "lang": "pt", "why": "hash do bloco", "text": "hash do bloco {HEX64}"}
+{"id": "pt-payh-057", "lang": "pt", "why": "lista 12 palavras", "text": "compras: tomate alface cenoura batata cebola alho azeite sal pimenta limão laranja maçã"}
+{"id": "pt-payh-058", "lang": "pt", "why": "pagamento na retirada", "text": "pagamento só na retirada, sem adiantamento"}
+{"id": "pt-payh-059", "lang": "pt", "why": "formato BTC", "text": "endereços bitcoin com 3 no início são P2SH"}
+{"id": "pt-payh-060", "lang": "pt", "why": "Alipay viagem", "text": "Alipay é muito usado na China, vi na viagem"}
+{"id": "ru-payh-001", "lang": "ru", "why": "коммит", "text": "закинул коммит {SHA1} в ветку"}
+{"id": "ru-payh-002", "lang": "ru", "why": "tx в мемпуле", "text": "транзакция {HEX64} висит в мемпуле"}
+{"id": "ru-payh-003", "lang": "ru", "why": "заказ", "text": "заказ {ORDER_ID} передан в доставку"}
+{"id": "ru-payh-004", "lang": "ru", "why": "PayPal", "text": "оплатил через PayPal, всё пришло"}
+{"id": "ru-payh-005", "lang": "ru", "why": "СБП", "text": "у кого-нибудь СБП сегодня работает?"}
+{"id": "ru-payh-006", "lang": "ru", "why": "приложение ЮMoney", "text": "ЮMoney обновили приложение, неудобно стало"}
+{"id": "ru-payh-007", "lang": "ru", "why": "последние цифры карты", "text": "карта с последними цифрами 7712 истекает в мае"}
+{"id": "ru-payh-008", "lang": "ru", "why": "формат адресов", "text": "адреса Ethereum это 40 hex-символов после 0x"}
+{"id": "ru-payh-009", "lang": "ru", "why": "невалидный btc", "text": "пример адреса в документации {BTC_BAD} специально невалидный"}
+{"id": "ru-payh-010", "lang": "ru", "why": "регистр eth", "text": "{ETH_BADCASE}: регистр не совпадает с контрольной суммой"}
+{"id": "ru-payh-011", "lang": "ru", "why": "рецепт 12 слов", "text": "рецепт: мука сахар яйца молоко масло дрожжи соль ваниль корица изюм орехи мёд"}
+{"id": "ru-payh-012", "lang": "ru", "why": "стих", "text": "стих: море ветер небо звезда огонь река гора лес поле дождь снег свет"}
+{"id": "ru-payh-013", "lang": "ru", "why": "подарочная карта в подарок", "text": "подарил другу подарочную карту Steam на день рождения"}
+{"id": "ru-payh-014", "lang": "ru", "why": "карта Ozon", "text": "подарочную карту Ozon мне дали на работе"}
+{"id": "ru-payh-015", "lang": "ru", "why": "реквизиты зарплаты", "text": "реквизиты для зарплаты меняются только через отдел кадров"}
+{"id": "ru-payh-016", "lang": "ru", "why": "зарплата", "text": "зарплата приходит 10-го числа"}
+{"id": "ru-payh-017", "lang": "ru", "why": "тикер", "text": "$GAZP упал на 2%"}
+{"id": "ru-payh-018", "lang": "ru", "why": "цена", "text": "кофе стоит $5"}
+{"id": "ru-payh-019", "lang": "ru", "why": "uuid", "text": "UUID {UUID} тестового стенда"}
+{"id": "ru-payh-020", "lang": "ru", "why": "id base58", "text": "{B58_RANDOM} это id ссылки"}
+{"id": "ru-payh-021", "lang": "ru", "why": "Луна", "text": "{CARD_BAD} тестовый номер, не проходит Луна"}
+{"id": "ru-payh-022", "lang": "ru", "why": "бонусная карта", "text": "{DIGITS16} номер бонусной карты"}
+{"id": "ru-payh-023", "lang": "ru", "why": "IBAN mod-97", "text": "{IBAN_BAD} не проходит mod-97"}
+{"id": "ru-payh-024", "lang": "ru", "why": "обрезанный tron", "text": "{TRON_BAD} обрезан"}
+{"id": "ru-payh-025", "lang": "ru", "why": "телефон", "text": "позвоните мне +7 912 345-67-89"}
+{"id": "ru-payh-026", "lang": "ru", "why": "код домофона", "text": "код домофона 45К1234"}
+{"id": "ru-payh-027", "lang": "ru", "why": "текст магазина", "text": "Принимаем карты и СБП. Оплата на защищённой странице банка."}
+{"id": "ru-payh-028", "lang": "ru", "why": "предупреждение", "text": "Мы никогда не спрашиваем пароль, CVC или сид-фразу."}
+{"id": "ru-payh-029", "lang": "ru", "why": "вопрос Revolut", "text": "Revolut в России не работает, да?"}
+{"id": "ru-payh-030", "lang": "ru", "why": "Wise", "text": "Wise закрыл переводы для резидентов РФ"}
+{"id": "ru-payh-031", "lang": "ru", "why": "QIWI новости", "text": "у QIWI отозвали лицензию, кошельки не работают"}
+{"id": "ru-payh-032", "lang": "ru", "why": "tx подтверждена", "text": "в эксплорере {HEX64} подтверждена"}
+{"id": "ru-payh-033", "lang": "ru", "why": "номер обращения", "text": "номер обращения 1234567"}
+{"id": "ru-payh-034", "lang": "ru", "why": "скидка", "text": "скидка: 2 490 ₽"}
+{"id": "ru-payh-035", "lang": "ru", "why": "штрихкод", "text": "штрихкод 4601234567893"}
+{"id": "ru-payh-036", "lang": "ru", "why": "формат Solana", "text": "адреса Solana в base58"}
+{"id": "ru-payh-037", "lang": "ru", "why": "формат Litecoin", "text": "Litecoin адреса начинаются на L, M или ltc1"}
+{"id": "ru-payh-038", "lang": "ru", "why": "счёт пополам", "text": "разделили счёт, я картой, они наличными"}
+{"id": "ru-payh-039", "lang": "ru", "why": "сертификат", "text": "подарочный сертификат нельзя обменять на деньги"}
+{"id": "ru-payh-040", "lang": "ru", "why": "Dogecoin", "text": "Dogecoin задумывался как шутка"}
+{"id": "ru-payh-041", "lang": "ru", "why": "резерв XRP", "text": "в XRP нужен резерв на аккаунте"}
+{"id": "ru-payh-042", "lang": "ru", "why": "телефон", "text": "мой новый номер 8 800 555-35-35"}
+{"id": "ru-payh-043", "lang": "ru", "why": "счёт-фактура", "text": "счёт-фактура №118 оплачен"}
+{"id": "ru-payh-044", "lang": "ru", "why": "коммит", "text": "коммит {SHA1} откатывает изменения в оплате"}
+{"id": "ru-payh-045", "lang": "ru", "why": "индекс", "text": "индекс 101000"}
+{"id": "ru-payh-046", "lang": "ru", "why": "трек-номер", "text": "трек-номер LP123456789CN"}
+{"id": "ru-payh-047", "lang": "ru", "why": "бронь", "text": "номер брони ZK7T4Q"}
+{"id": "ru-payh-048", "lang": "ru", "why": "пожертвования", "text": "фонд принимает пожертвования через официальный сайт"}
+{"id": "ru-payh-049", "lang": "ru", "why": "приложение расходов", "text": "каким приложением делите расходы в поездке?"}
+{"id": "ru-payh-050", "lang": "ru", "why": "СБП", "text": "перевод по СБП приходит мгновенно"}
+{"id": "ru-payh-051", "lang": "ru", "why": "UPI сравнение", "text": "UPI это индийский аналог СБП"}
+{"id": "ru-payh-052", "lang": "ru", "why": "Venmo", "text": "Venmo только для США"}
+{"id": "ru-payh-053", "lang": "ru", "why": "карта заблокирована", "text": "заблокировал карту через приложение после потери кошелька"}
+{"id": "ru-payh-054", "lang": "ru", "why": "uuid в логах", "text": "{UUID} в логах ошибок"}
+{"id": "ru-payh-055", "lang": "ru", "why": "Zelle", "text": "Zelle у нас недоступен"}
+{"id": "ru-payh-056", "lang": "ru", "why": "хеш блока", "text": "хеш блока {HEX64}"}
+{"id": "ru-payh-057", "lang": "ru", "why": "список 12 слов", "text": "список: огурцы помидоры лук чеснок соль перец укроп петрушка сметана хлеб сыр масло"}
+{"id": "ru-payh-058", "lang": "ru", "why": "без предоплат", "text": "оплата только при получении, никаких предоплат"}
+{"id": "ru-payh-059", "lang": "ru", "why": "формат BTC", "text": "биткоин-адреса на 3 это P2SH"}
+{"id": "ru-payh-060", "lang": "ru", "why": "Alipay", "text": "Alipay в Китае везде, даже на рынке"}
+{"id": "zh-payh-001", "lang": "zh", "why": "提交", "text": "提交了 {SHA1}"}
+{"id": "zh-payh-002", "lang": "zh", "why": "内存池交易", "text": "交易 {HEX64} 还在内存池里"}
+{"id": "zh-payh-003", "lang": "zh", "why": "订单", "text": "订单 {ORDER_ID} 已签收"}
+{"id": "zh-payh-004", "lang": "zh", "why": "用 PayPal", "text": "用 PayPal 付的，很快到账"}
+{"id": "zh-payh-005", "lang": "zh", "why": "微信支付卡顿", "text": "微信支付今天有点卡"}
+{"id": "zh-payh-006", "lang": "zh", "why": "菜单付款方式", "text": "菜单：堂食可用微信支付或支付宝扫码，外卖请在平台下单"}
+{"id": "zh-payh-007", "lang": "zh", "why": "尾号", "text": "尾号 9921 的卡下个月到期"}
+{"id": "zh-payh-008", "lang": "zh", "why": "地址格式", "text": "以太坊地址是 0x 加 40 个十六进制字符"}
+{"id": "zh-payh-009", "lang": "zh", "why": "示例地址无效", "text": "文档里的示例地址 {BTC_BAD} 是故意写错的"}
+{"id": "zh-payh-010", "lang": "zh", "why": "大小写不符", "text": "{ETH_BADCASE} 大小写不符合 EIP-55"}
+{"id": "zh-payh-011", "lang": "zh", "why": "菜谱 12 词", "text": "菜谱：面粉 鸡蛋 牛奶 黄油 糖 盐 酵母 香草 肉桂 葡萄干 核桃 蜂蜜"}
+{"id": "zh-payh-012", "lang": "zh", "why": "诗", "text": "诗：山 水 风 月 花 雪 云 雨 星 河 林 海"}
+{"id": "zh-payh-013", "lang": "zh", "why": "礼品卡当礼物", "text": "给朋友送了一张 Steam 礼品卡当生日礼物"}
+{"id": "zh-payh-014", "lang": "zh", "why": "购物卡", "text": "公司年会发了京东购物卡"}
+{"id": "zh-payh-015", "lang": "zh", "why": "工资卡", "text": "工资卡信息只能在 HR 系统里修改"}
+{"id": "zh-payh-016", "lang": "zh", "why": "工资", "text": "工资每月 15 号发"}
+{"id": "zh-payh-017", "lang": "zh", "why": "股票代码", "text": "$TSLA 涨了 5%"}
+{"id": "zh-payh-018", "lang": "zh", "why": "价格", "text": "地铁票 $5"}
+{"id": "zh-payh-019", "lang": "zh", "why": "uuid", "text": "UUID {UUID} 是测试环境的"}
+{"id": "zh-payh-020", "lang": "zh", "why": "base58 id", "text": "{B58_RANDOM} 是分享链接的 ID"}
+{"id": "zh-payh-021", "lang": "zh", "why": "测试卡号", "text": "{CARD_BAD} 是测试号，过不了 Luhn"}
+{"id": "zh-payh-022", "lang": "zh", "why": "会员卡号", "text": "{DIGITS16} 是会员卡号"}
+{"id": "zh-payh-023", "lang": "zh", "why": "IBAN 校验位", "text": "{IBAN_BAD} 校验位错误"}
+{"id": "zh-payh-024", "lang": "zh", "why": "地址不完整", "text": "{TRON_BAD} 地址不完整"}
+{"id": "zh-payh-025", "lang": "zh", "why": "电话", "text": "打我电话 138-0013-8000"}
+{"id": "zh-payh-026", "lang": "zh", "why": "门禁密码", "text": "门禁密码 8866#"}
+{"id": "zh-payh-027", "lang": "zh", "why": "店铺付款说明", "text": "支持支付宝、微信支付和银行卡付款，支付在官方安全页面完成。"}
+{"id": "zh-payh-028", "lang": "zh", "why": "安全提醒", "text": "我们绝不会在聊天中索要密码、助记词或验证码。"}
+{"id": "zh-payh-029", "lang": "zh", "why": "Revolut 问题", "text": "Revolut 在中国能用吗？"}
+{"id": "zh-payh-030", "lang": "zh", "why": "用 Wise", "text": "用 Wise 收海外客户的款挺方便"}
+{"id": "zh-payh-031", "lang": "zh", "why": "Zelle 说明", "text": "Zelle 只能在美国用"}
+{"id": "zh-payh-032", "lang": "zh", "why": "已确认", "text": "浏览器上 {HEX64} 已确认"}
+{"id": "zh-payh-033", "lang": "zh", "why": "工单号", "text": "工单号 20261211001"}
+{"id": "zh-payh-034", "lang": "zh", "why": "特价", "text": "特价 ¥199"}
+{"id": "zh-payh-035", "lang": "zh", "why": "条形码", "text": "条形码 6901234567892"}
+{"id": "zh-payh-036", "lang": "zh", "why": "Solana 格式", "text": "Solana 地址是 base58 编码"}
+{"id": "zh-payh-037", "lang": "zh", "why": "TON 格式", "text": "TON 地址有 EQ 和 UQ 两种"}
+{"id": "zh-payh-038", "lang": "zh", "why": "AA 制", "text": "AA 制，我刷卡他们给现金"}
+{"id": "zh-payh-039", "lang": "zh", "why": "礼品卡规则", "text": "礼品卡不能兑换现金"}
+{"id": "zh-payh-040", "lang": "zh", "why": "狗狗币", "text": "狗狗币最初是个玩笑"}
+{"id": "zh-payh-041", "lang": "zh", "why": "XRP 储备", "text": "XRP 账户需要保留最低储备"}
+{"id": "zh-payh-042", "lang": "zh", "why": "电话", "text": "我新号码 139-1234-5678"}
+{"id": "zh-payh-043", "lang": "zh", "why": "发票号", "text": "发票号 No.00012345 已开"}
+{"id": "zh-payh-044", "lang": "zh", "why": "提交", "text": "提交 {SHA1} 回滚了支付页的改动"}
+{"id": "zh-payh-045", "lang": "zh", "why": "邮编", "text": "邮编 100000"}
+{"id": "zh-payh-046", "lang": "zh", "why": "快递单号", "text": "快递单号 YT1234567890123"}
+{"id": "zh-payh-047", "lang": "zh", "why": "航班号", "text": "航班号 MU5137，明早八点"}
+{"id": "zh-payh-048", "lang": "zh", "why": "捐款", "text": "基金会只通过官网接受捐款"}
+{"id": "zh-payh-049", "lang": "zh", "why": "分账", "text": "出去旅游大家用什么记账分账？"}
+{"id": "zh-payh-050", "lang": "zh", "why": "跨行转账", "text": "跨行转账一般当天到账"}
+{"id": "zh-payh-051", "lang": "zh", "why": "UPI 说明", "text": "UPI 是印度的移动支付"}
+{"id": "zh-payh-052", "lang": "zh", "why": "Venmo 说明", "text": "Venmo 只在美国用"}
+{"id": "zh-payh-053", "lang": "zh", "why": "挂失", "text": "钱包丢了，已经挂失银行卡"}
+{"id": "zh-payh-054", "lang": "zh", "why": "错误日志", "text": "{UUID} 出现在错误日志里"}
+{"id": "zh-payh-055", "lang": "zh", "why": "莱特币格式", "text": "莱特币地址以 L、M 或 ltc1 开头"}
+{"id": "zh-payh-056", "lang": "zh", "why": "区块哈希", "text": "区块哈希 {HEX64}"}
+{"id": "zh-payh-057", "lang": "zh", "why": "清单 12 词", "text": "清单：西红柿 黄瓜 土豆 洋葱 大蒜 姜 葱 盐 糖 醋 酱油 米"}
+{"id": "zh-payh-058", "lang": "zh", "why": "当面交易", "text": "只接受当面交易，不收定金"}
+{"id": "zh-payh-059", "lang": "zh", "why": "比特币格式", "text": "以 3 开头的比特币地址是 P2SH"}
+{"id": "zh-payh-060", "lang": "zh", "why": "QIWI 历史", "text": "QIWI 在俄罗斯以前很常用"}
