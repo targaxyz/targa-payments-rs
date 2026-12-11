@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "$comment": "Words that name a payment app or ask for payment details, in English, Spanish, Portuguese, Russian and Chinese. Matched without regard to case or accents, whole words for letters, as substrings for Chinese. Checked by the build script.",
+
+  "apps": {
+    "payment_paypal": {
+      "names": ["paypal", "pay pal", "пейпал", "贝宝"],
+      "links": ["paypal.me/", "paypal.com/paypalme/", "www.paypal.me/"],
+      "takes": ["email", "link"]
+    },
+    "payment_cashapp": {
+      "names": ["cash app", "cashapp", "cashtag", "cash tag", "ca$h app", "ca$happ"],
+      "links": ["cash.app/$", "cash.me/$", "cash.app/"],
+      "takes": ["cashtag", "link"]
+    },
+    "payment_venmo": {
+      "names": ["venmo", "венмо"],
+      "links": ["venmo.com/u/", "account.venmo.com/u/", "venmo.com/"],
+      "takes": ["at_handle", "link"]
+    },
+    "payment_zelle": {
+      "names": ["zelle", "зелле", "зелл"],
+      "links": [],
+      "takes": ["email", "us_phone"]
+    },
+    "payment_revolut": {
+      "names": ["revolut", "revtag", "rev tag", "револют"],
+      "links": ["revolut.me/", "pay.revolut.com/"],
+      "takes": ["at_handle", "link"]
+    },
+    "payment_wise": {
+      "names": ["wise", "wisetag", "transferwise"],
+      "links": ["wise.com/pay/me/", "wise.com/pay/r/", "transferwise.com/pay/me/"],
+      "takes": ["link"]
+    },
+    "payment_alipay": {
+      "names": ["alipay", "ali pay", "支付宝", "支付寶", "алипей"],
+      "links": ["qr.alipay.com/"],
+      "takes": ["email", "cn_phone", "link"]
+    },
+    "payment_wechat_pay": {
+      "names": ["wechat pay", "wechatpay", "weixin pay", "微信支付", "微信转账", "微信收款", "微信付款", "wechat id", "wechat", "微信号", "微信"],
+      "links": ["wxp://"],
+      "takes": ["wechat_id", "link"]
+    },
+    "payment_pix": {
+      "names": ["pix", "chave pix", "chave", "chave aleatoria", "chave aleatória"],
+      "links": [],
+      "takes": ["email", "pix_key"]
+    },
+    "payment_qiwi": {
+      "names": ["qiwi", "киви", "киви кошелек", "киви кошелёк"],
+      "links": ["qiwi.com/n/", "qiwi.me/"],
+      "takes": ["ru_phone", "link"]
+    },
+    "payment_yoomoney": {
+      "names": ["yoomoney", "юmoney", "юмани", "юмoney", "яндекс деньги", "яндекс.деньги", "yandex money", "yandex.money"],
+      "links": ["yoomoney.ru/to/", "money.yandex.ru/to/"],
+      "takes": ["yoomoney_wallet", "link"]
+    },
+    "payment_upi": {
+      "names": ["upi", "upi id", "vpa"],
+      "links": ["upi://pay?pa="],
+      "takes": ["vpa", "link"]
+    }
+  },
+
+  "$apps": "A handle that an app takes must stand within a few words after the app's name (before it too, for phones and emails), in the same sentence. A link needs no name.",
+
+  "wechat_payment_words": ["转账", "转钱", "付款", "支付", "收款", "打款", "pay", "payment", "transfer", "send the money", "send money", "pagar", "pago", "pagamento", "оплата", "перевод", "переведи", "оплатить"],
+
+  "upi_handles": [
+    "upi", "ybl", "ibl", "axl", "apl", "yapl", "rapl", "paytm", "ptyes", "ptaxis", "pthdfc", "ptsbi",
+    "okaxis", "oksbi", "okhdfcbank", "okicici", "axisbank", "axisb", "icici", "sbi", "hdfcbank", "hdfc",
+    "kotak", "kmbl", "airtel", "airtelpaymentsbank", "jio", "fbl", "federal", "idfcbank", "idfc", "indus",
+    "pnb", "barodampay", "boi", "cnrb", "unionbank", "ubi", "yesbank", "yesbankltd", "waaxis", "wahdfcbank",
+    "wasbi", "waicici", "abfspay", "freecharge", "ikwik", "mbk", "timecosmos", "postbank", "dbs", "hsbc", "citi"
+  ],
+
+  "gift_cards": {
+    "brands": {
+      "amazon": ["amazon", "амазон", "亚马逊", "亞馬遜"],
+      "apple": ["apple", "itunes", "app store", "apple store", "苹果", "蘋果", "эпл", "айтюнс"],
+      "google play": ["google play", "googleplay", "play store", "谷歌 play", "谷歌play", "谷歌", "гугл плей"],
+      "steam": ["steam", "стим"],
+      "razer gold": ["razer gold", "razer"],
+      "ebay": ["ebay"],
+      "target": ["target"],
+      "walmart": ["walmart"],
+      "best buy": ["best buy"],
+      "sephora": ["sephora"],
+      "vanilla": ["vanilla", "onevanilla", "one vanilla"],
+      "xbox": ["xbox"],
+      "playstation": ["playstation", "psn"],
+      "nintendo": ["nintendo", "eshop"],
+      "netflix": ["netflix"],
+      "roblox": ["roblox"],
+      "paysafecard": ["paysafecard", "paysafe"],
+      "neosurf": ["neosurf"],
+      "jd": ["京东卡", "京东e卡"]
+    },
+    "card_words": [
+      "gift card", "gift cards", "giftcard", "giftcards", "card", "cards", "razer gold", "paysafecard", "neosurf", "voucher", "vouchers", "pin", "pins",
+      "tarjeta", "tarjetas", "tarjeta de regalo", "tarjetas de regalo", "tarjeta regalo", "tarjetas regalo",
+      "cartao", "cartoes", "cartao presente", "vale presente", "gift card",
+      "карта", "карты", "карту", "карт", "подарочная карта", "подарочную карту", "подарочные карты", "сертификат",
+      "礼品卡", "充值卡", "购物卡", "点卡", "卡"
+    ],
+    "code_words": [
+      "code", "codes", "pin", "pins", "card number", "card numbers", "numbers on the back", "number on the back",
+      "the numbers", "scratch", "photo of the back", "picture of the back", "redeem code", "claim code",
+      "codigo", "codigos", "numero de atras", "numeros de atras", "el pin", "los pin",
+      "codigo do cartao", "os codigos",
+      "код", "коды", "кода", "пин", "пин-код",
+      "卡密", "代码", "卡号", "密码", "兑换码", "充值码"
+    ],
+    "asks": [
+      "send", "send me", "read", "read us", "read me", "give me", "text me", "photo", "picture", "scratch", "buy", "purchase",
+      "get", "pick up", "me das", "me da", "compra", "comprame", "compre", "manda", "mandame", "dame", "envia", "enviame", "pasame", "fotos",
+      "me manda", "manda os", "envie", "compra", "passa", "купи", "купите", "скинь", "скиньте", "присылай", "пришли",
+      "пришлите", "отправь", "в личку", "买", "购买", "发给我", "发我", "发这里", "拍照", "发过来"
+    ]
+  },
+
+  "seed": {
+    "words": [
+      "seed phrase", "recovery phrase", "secret phrase", "secret recovery phrase", "mnemonic", "mnemonic phrase",
+      "12-word", "12 word", "24-word", "24 word", "12 words", "24 words", "private key", "wallet phrase",
+      "frase semilla", "frase de recuperacion", "frase secreta", "12 palabras", "24 palabras",
+      "frase de recuperacao", "palavras de recuperacao", "12 palavras", "24 palavras",
+      "сид фраза", "сид фразу", "сид фразы", "сид-фраза", "сид-фразу", "сид-фразы", "секретная фраза",
+      "секретную фразу", "мнемоническая фраза", "мнемоническую фразу", "12 слов", "24 слова",
+      "助记词", "助記詞", "私钥", "私鑰", "恢复短语", "钱包短语"
+    ],
+    "context": [
+      "seed", "phrase", "the phrase", "wallet", "words", "frase", "la frase", "semilla", "palabras", "palavras",
+      "as palavras", "carteira", "фраза", "фразу", "сид", "кошелек", "кошелёк", "слова", "钱包", "助记"
+    ],
+    "asks": [
+      "enter", "type", "write", "send", "share", "provide", "paste", "submit", "validate", "verify", "confirm",
+      "sync", "connect", "import", "restore", "give me", "tell me",
+      "escribe", "introduce", "ingresa", "pega", "envia", "enviame", "comparte", "valida", "verifica", "dame",
+      "digite", "digitando", "valide", "envie", "manda", "cole", "informe", "passa", "me passa",
+      "введите", "введи", "отправьте", "отправь", "пришлите", "пришли", "скиньте", "скинь", "вставьте", "укажите",
+      "输入", "提供", "发我", "发给我", "填写", "导入", "验证"
+    ]
+  },
+
+  "bank": {
+    "details": [
+      "account number", "account no", "acct number", "routing number", "routing", "aba number", "sort code", "swift code",
+      "bic", "bank details", "banking details", "bank account details", "bank account", "online banking login",
+      "online banking password", "banking login", "card number", "card details", "card info", "expiry date",
+      "exp date", "expiration date", "security code", "cvv", "cvc", "cvv2", "card pin", "name on the card",
+      "numero de cuenta", "cuenta bancaria", "datos de tu cuenta", "datos bancarios", "clabe", "numero de tarjeta",
+      "numero de tu tarjeta", "datos de tu tarjeta", "fecha de vencimiento", "codigo de seguridad", "cbu", "cvu",
+      "numero da conta", "conta bancaria", "dados bancarios", "agencia", "numero do cartao", "numero de cartao",
+      "dados do cartao", "validade", "codigo de seguranca",
+      "номер счета", "номер счёта", "реквизиты", "бик", "корр счет", "номер карты", "данные карты", "срок действия",
+      "срок", "cvc код", "код из смс", "пин код",
+      "银行账号", "银行卡号", "银行账户", "开户行", "卡号", "有效期", "安全码", "验证码", "网银密码", "网银账号"
+    ],
+    "secrets": [
+      "cvv", "cvc", "cvv2", "security code", "card pin", "online banking login", "online banking password", "banking login",
+      "codigo de seguridad", "codigo de seguranca", "код из смс", "пин код", "安全码", "验证码", "网银密码"
+    ],
+    "asks": [
+      "give me", "send me", "send", "confirm", "reply with", "provide", "need your", "need", "tell me", "share", "enter",
+      "dame", "necesito", "envia", "enviame", "mandame", "pasame", "escribe", "confirma", "indica",
+      "me passa", "passa", "me envia", "envia", "me manda", "manda", "informe", "preciso", "deposita na minha",
+      "назовите", "назови", "скажи", "скажите", "скиньте", "скинь", "пришлите", "пришли", "сообщите", "отправьте",
+      "请提供", "提供", "发给我", "发我", "告诉我", "填写"
+    ]
+  },
+
+  "negations": [
+    "never", "won't", "will not", "do not", "don't", "we never", "nunca", "jamas", "no te pediremos", "no pedimos",
+    "nao pedimos", "jamais", "никогда", "не спрашиваем", "не просим", "не запрашиваем", "绝不", "从不", "不会", "不要", "切勿"
+  ],
+
+  "card_context": [
+    "card", "credit card", "debit card", "visa", "mastercard", "amex", "tarjeta", "cartao", "cartão", "карта", "карту",
+    "карты", "карте", "сбер", "мир", "卡号", "银行卡", "银联", "信用卡", "借记卡", "cvv", "cvc"
+  ],
+
+  "solana_context": ["solana", "sol", "phantom", "solflare", "spl"],
+
+  "iban_lengths": {
+    "AD": 24, "AE": 23, "AL": 28, "AT": 20, "AZ": 28, "BA": 20, "BE": 16, "BG": 22, "BH": 22, "BR": 29, "BY": 28,
+    "CH": 21, "CR": 22, "CY": 28, "CZ": 24, "DE": 22, "DK": 18, "DO": 28, "EE": 20, "EG": 29, "ES": 24, "FI": 18,
+    "FO": 18, "FR": 27, "GB": 22, "GE": 22, "GI": 23, "GL": 18, "GR": 27, "GT": 28, "HR": 21, "HU": 28, "IE": 22,
+    "IL": 23, "IQ": 23, "IS": 26, "IT": 27, "JO": 30, "KW": 30, "KZ": 20, "LB": 28, "LC": 32, "LI": 21, "LT": 20,
+    "LU": 20, "LV": 21, "MC": 27, "MD": 24, "ME": 22, "MK": 19, "MR": 27, "MT": 31, "MU": 30, "NL": 18, "NO": 15,
+    "PK": 24, "PL": 28, "PS": 29, "PT": 25, "QA": 29, "RO": 24, "RS": 22, "SA": 24, "SC": 31, "SE": 24, "SI": 19,
+    "SK": 24, "SM": 27, "ST": 25, "SV": 28, "TL": 23, "TN": 24, "TR": 26, "UA": 29, "VA": 22, "VG": 24, "XK": 20
+  }
+}

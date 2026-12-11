@@ -1,0 +1,45 @@
+[package]
+name = "targa-payments"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.71"
+description = "Find payment details in messages and profiles: crypto addresses checked by checksum (BTC, EVM, TRON, TON, SOL, LTC, DOGE, XRP), recovery phrases, payment handles and links, gift-card requests, IBANs, card numbers and bank-detail requests."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/targaxyz/targa-payments-rs"
+homepage = "https://targa.dev/developers"
+documentation = "https://docs.rs/targa-payments"
+authors = ["Targa"]
+keywords = ["scam", "fraud", "moderation", "crypto", "trust-safety"]
+categories = ["text-processing"]
+build = "build.rs"
+include = [
+    "/src",
+    "/tests",
+    "/data",
+    "/build.rs",
+    "/examples",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/LICENSE",
+]
+
+[features]
+default = []
+# Serialize and deserialize findings (passes through to targa-finding).
+serde = ["targa-finding/serde", "targa-unmask/serde"]
+
+[dependencies]
+targa-finding = "0.1"
+targa-unmask = "0.2"
+
+[dev-dependencies]
+serde_json = "1"
+
+# The tests replay the corpora; optimized, they take a few seconds. Overflow
+# checks and debug assertions stay on.
+[profile.test]
+opt-level = 2
+
+[package.metadata.docs.rs]
+all-features = true
